@@ -1,0 +1,279 @@
+**[🏠 홈](Home)**
+
+---
+
+**[📋 소개](presentation)**
+- [우리는 누구인가](presentation/who-are-we)
+- [기여하기](presentation/contribute)
+- [라이선스](presentation/license)
+- [유용한 링크](presentation/useful-links)
+
+---
+
+**[📔 기본 사용법](basic-usage)**
+- [준비 및 설치](basic-usage/preparation-and-installation)
+- [시작하기](basic-usage/getting-started)
+  - [EmulationStation 사용법](basic-usage/getting-started/emulationstation)
+  - [설정 파일](basic-usage/getting-started/retropangui-conf)
+  - [업데이트](basic-usage/getting-started/update)
+  - [재설치](basic-usage/getting-started/reinstallation)
+  - [문제 해결](basic-usage/getting-started/troubleshooting)
+  - [특수 명령어](basic-usage/getting-started/special-commands)
+    - [게임 중](basic-usage/getting-started/special-commands/in-game)
+    - [메뉴에서](basic-usage/getting-started/special-commands/in-menu)
+- [파일 관리](basic-usage/file-management)
+- [용어집](basic-usage/glossary)
+- [기능](basic-usage/features)
+  - [BIOS 관리자](basic-usage/features/bios-manager)
+  - [부팅 영상](basic-usage/features/boot-videos) 🚧
+  - [내장 스크래퍼](basic-usage/features/internal-scraper) 🚧
+  - [Kodi 미디어 센터](basic-usage/features/kodi)
+    - [리모컨 사용](basic-usage/features/kodi/remote-control) 🚧
+  - [라이트건](basic-usage/features/lightgun) 🚧
+    - [캘리브레이션](basic-usage/features/lightgun/calibration) 🚧
+    - [게임 호환성 목록](basic-usage/features/lightgun/games-compatibility) 🚧
+    - [고급 사용자용](basic-usage/features/lightgun/for-advanced-users) 🚧
+  - [넷플레이](basic-usage/features/netplay) 🚧
+    - [설정](basic-usage/features/netplay/configuration) 🚧
+    - [Dolphin 안내](basic-usage/features/netplay/dolphin) 🚧
+    - [Libretro 안내](basic-usage/features/netplay/libretro) 🚧
+  - [오버레이](basic-usage/features/overlays) 🚧
+  - [초기화](basic-usage/features/reset-to-factory)
+  - [레트로 어치브먼트](basic-usage/features/retroachievements) 🚧
+  - [AI 게임 내 번역](basic-usage/features/ai-translation) 🚧
+  - [화면 보호기](basic-usage/features/screensavers) 🚧
+  - [검색 기능](basic-usage/features/search) 🚧
+  - [업데이트 관리자 (OTA)](basic-usage/features/update-manager)
+  - [비디오 스냅](basic-usage/features/video-snap) 🚧
+  - [가상 시스템](basic-usage/features/virtual-systems) 🚧
+  - [웹 매니저](basic-usage/features/webmanager) 🚧
+
+---
+
+**[📚 튜토리얼](tutorials)**
+- [오디오](tutorials/audio)
+  - [아날로그 오디오 출력](tutorials/audio/analog-audio) 🚧
+  - [HifiBerry 오디오](tutorials/audio/hifiberry) 🚧
+  - [GPIO 볼륨 컨트롤](tutorials/audio/gpio-volume) 🚧
+- [컨트롤러](tutorials/controllers)
+  - [버튼 커스텀 설정](tutorials/controllers/custom-buttons)
+    - [에뮬레이터별 커스텀 설정](tutorials/controllers/custom-buttons/per-emulator-config) 🚧
+    - [컨트롤러 매핑 커스터마이징](tutorials/controllers/custom-buttons/customize-mapping)
+    - [N64 컨트롤러 설정](tutorials/controllers/custom-buttons/n64-config) 🚧
+  - [컨트롤러 종류](tutorials/controllers/controllers)
+    - [iPega 컨트롤러 연결](tutorials/controllers/controllers/ipega) 🚧
+    - [닌텐도 온라인 무선 컨트롤러](tutorials/controllers/controllers/nintendo-online) 🚧
+    - [PSP로 플레이](tutorials/controllers/controllers/psp) 🚧
+    - [스마트폰으로 플레이](tutorials/controllers/controllers/smartphone) 🚧
+    - [PS3 컨트롤러 드라이버](tutorials/controllers/controllers/ps3-driver) 🚧
+    - [XArcade 사용](tutorials/controllers/controllers/xarcade) 🚧
+  - [GPIO](tutorials/controllers/gpio) 🚧
+    - [GPIO 컨트롤러](tutorials/controllers/gpio/gpio-controllers) 🚧
+    - [GPIO 버튼으로 에뮬 종료](tutorials/controllers/gpio/gpio-close-emulator) 🚧
+    - [GPIO 키보드 입력](tutorials/controllers/gpio/gpio-keyboard) 🚧
+    - [GPIO 포트별 기능 설정](tutorials/controllers/gpio/gpio-port-features) 🚧
+    - [코인 메커니즘 연결](tutorials/controllers/gpio/coin-mechanism) 🚧
+    - [gamecon으로 오리지널 패드](tutorials/controllers/gpio/gamecon) 🚧
+  - [컨트롤러 테스트](tutorials/controllers/test-configuration)
+    - [SDL2 jstest로 테스트](tutorials/controllers/test-configuration/jstest)
+  - [USB 인코더](tutorials/controllers/usb-encoders) 🚧
+    - [USB 키보드 인코더](tutorials/controllers/usb-encoders/keyboard-encoder) 🚧
+    - [Xin-Mo 컨트롤러 설정](tutorials/controllers/usb-encoders/xin-mo) 🚧
+- [프론트엔드 커스터마이징](tutorials/frontend-customization)
+  - [배경음악 추가](tutorials/frontend-customization/add-music)
+  - [테마 추가](tutorials/frontend-customization/add-themes)
+  - [픽셀 퍼펙트](tutorials/frontend-customization/pixel-perfect) 🚧
+- [게임](tutorials/games)
+  - [일반](tutorials/games/generalities)
+    - [ISO 및 ROM](tutorials/games/generalities/isos-and-roms)
+      - [ROM 그룹의 종류](tutorials/games/generalities/isos-and-roms/rom-groups)
+      - [추천 롬셋](tutorials/games/generalities/isos-and-roms/romsets)
+      - [ROM 정리 및 업데이트](tutorials/games/generalities/isos-and-roms/sort-roms) 🚧
+    - [셰이더 설정](tutorials/games/generalities/shaders) 🚧
+    - [ROM 이름 태그](tutorials/games/generalities/rom-name-tags)
+    - [합법적인 무료 ROM](tutorials/games/generalities/free-roms)
+  - [가이드](tutorials/games/guides)
+    - [32X](tutorials/games/guides/32x) 🚧
+    - [64DD](tutorials/games/guides/64dd) 🚧
+    - [아미가](tutorials/games/guides/amiga) 🚧
+    - [아타리 재규어](tutorials/games/guides/atari-jaguar) 🚧
+    - [아타리 ST](tutorials/games/guides/atari-st) 🚧
+    - [BBC 마이크로](tutorials/games/guides/bbc-micro) 🚧
+    - [Daphne](tutorials/games/guides/daphne) 🚧
+    - [DOS](tutorials/games/guides/dos)
+      - [DOSBox로 DOS 게임 실행](tutorials/games/guides/dos/dosbox)
+      - [DOSBox에서 마우스 사용](tutorials/games/guides/dos/mouse) 🚧
+    - [Dragon 32/64](tutorials/games/guides/dragon32) 🚧
+    - [드림캐스트](tutorials/games/guides/dreamcast) 🚧
+    - [패미컴 디스크 시스템](tutorials/games/guides/fds) 🚧
+    - [FBNeo](tutorials/games/guides/fbneo) 🚧
+    - [게임보이](tutorials/games/guides/game-boy) 🚧
+    - [게임큐브 / Wii](tutorials/games/guides/gamecube-wii) 🚧
+    - [Sega Model 3](tutorials/games/guides/model-3) 🚧
+    - [네오지오](tutorials/games/guides/neo-geo) 🚧
+    - [네오지오 CD](tutorials/games/guides/neo-geo-cd) 🚧
+    - [닌텐도 64](tutorials/games/guides/nintendo-64) 🚧
+    - [플레이스테이션 1](tutorials/games/guides/playstation-1)
+      - [BIOS 파일 준비](tutorials/games/guides/playstation-1/bios)
+      - [멀티디스크 관리 (M3U)](tutorials/games/guides/playstation-1/multidisc-m3u)
+      - [멀티디스크 관리 (PBP)](tutorials/games/guides/playstation-1/multidisc-pbp) 🚧
+      - [아날로그 모드 활성화](tutorials/games/guides/playstation-1/analog-mode)
+      - [메모리 카드 관리](tutorials/games/guides/playstation-1/memory-cards) 🚧
+      - [디스크 파일 변환](tutorials/games/guides/playstation-1/disc-conversion) 🚧
+    - [플레이스테이션 2](tutorials/games/guides/playstation-2) 🚧
+    - [ScummVM](tutorials/games/guides/scummvm)
+      - [FAQ](tutorials/games/guides/scummvm/faq)
+    - [슈퍼 패미컴](tutorials/games/guides/super-nintendo)
+      - [3~4인 플레이](tutorials/games/guides/super-nintendo/multiplayer) 🚧
+    - [Thomson MO/TO](tutorials/games/guides/thomson) 🚧
+    - [TI-99/4A](tutorials/games/guides/ti-99) 🚧
+    - [TIC-80](tutorials/games/guides/tic-80) 🚧
+    - [TRS-80 CoCo](tutorials/games/guides/trs80) 🚧
+    - [ZX Spectrum](tutorials/games/guides/zx-spectrum) 🚧
+  - [Moonlight](tutorials/games/moonlight) 🚧
+- [네트워크](tutorials/network)
+  - [블루투스](tutorials/network/bluetooth) 🚧
+  - [IP](tutorials/network/ip)
+    - [IP 주소 찾기](tutorials/network/ip/discover-ip)
+    - [고정 IP 설정](tutorials/network/ip/static-ip) 🚧
+  - [Share (파일 공유)](tutorials/network/share)
+  - [WiFi](tutorials/network/wifi) 🚧
+- [기타](tutorials/others) 🚧
+- [시스템](tutorials/system)
+  - [접근 (SSH / SFTP)](tutorials/system/access)
+  - [백업 및 복제](tutorials/system/backups) 🚧
+  - [설치](tutorials/system/installation)
+  - [수정](tutorials/system/modification) 🚧
+- [문제 해결](tutorials/troubleshooting)
+- [유틸리티](tutorials/utilities)
+  - [DAT 관리](tutorials/utilities/dat-management) 🚧
+  - [ROM 변환](tutorials/utilities/rom-conversion) 🚧
+  - [ROM 관리](tutorials/utilities/rom-management)
+    - [ROM MD5 체크섬 확인](tutorials/utilities/rom-management/md5-check) 🚧
+    - [Romulus ROM 매니저](tutorials/utilities/rom-management/romulus) 🚧
+  - [스크랩 관리](tutorials/utilities/scrap-management) 🚧
+  - [이미지 쓰기 (플래싱)](tutorials/utilities/write-image)
+- [비디오](tutorials/video)
+  - [CRT](tutorials/video/crt) 🚧
+  - [디스플레이 설정](tutorials/video/display-configuration)
+  - [HDMI](tutorials/video/hdmi)
+  - [LCD](tutorials/video/lcd) 🚧
+  - [TFT](tutorials/video/tft) 🚧
+
+---
+
+**[🔨 고급 사용법](advanced-usage)**
+- [아케이드 설정](advanced-usage/arcade) 🚧
+- [설정 오버라이드](advanced-usage/configuration-override)
+  - [RetroArch 오버라이드](advanced-usage/configuration-override/retroarch-overrides)
+- [테마 만들기](advanced-usage/create-theme) 🚧
+- [팬 컨트롤러](advanced-usage/fan-controller) 🚧
+- [수동 업데이트 (OTA)](advanced-usage/manual-update)
+- [패드-키보드](advanced-usage/pad-to-keyboard) 🚧
+- [RetroArch](advanced-usage/retroarch)
+- [ES 이벤트 스크립트](advanced-usage/es-events) 🚧
+- [시스템 표시 설정](advanced-usage/systems-display) 🚧
+
+---
+
+**[🎮 에뮬레이터](emulators)**
+- [아케이드](emulators/arcade) 🚧
+  - [Atomiswave](emulators/arcade/atomiswave) 🚧
+  - [Daphne](emulators/arcade/daphne) 🚧
+  - [Final Burn Neo](emulators/arcade/final-burn-neo) 🚧
+  - [MAME](emulators/arcade/mame) 🚧
+  - [Naomi](emulators/arcade/naomi) 🚧
+  - [Naomi GD-ROM](emulators/arcade/naomi-gd-rom) 🚧
+  - [Sega Model 3](emulators/arcade/sega-model-3) 🚧
+- [컴퓨터](emulators/computers)
+  - [Amiga 600](emulators/computers/amiga-600) 🚧
+  - [Amiga 1200](emulators/computers/amiga-1200) 🚧
+  - [Amstrad CPC](emulators/computers/amstrad-cpc) 🚧
+  - [Apple II](emulators/computers/apple-2) 🚧
+  - [Apple IIgs](emulators/computers/apple-2gs) 🚧
+  - [Atari 800](emulators/computers/atari-800) 🚧
+  - [Atari ST](emulators/computers/atari-st) 🚧
+  - [BBC Micro](emulators/computers/bbc-micro) 🚧
+  - [Commodore 64](emulators/computers/commodore-64) 🚧
+  - [DOS](emulators/computers/dos)
+  - [Dragon 32/64](emulators/computers/dragon32) 🚧
+  - [Elektronika BK](emulators/computers/elektronika-bk) 🚧
+  - [MSX 1](emulators/computers/msx-1) 🚧
+  - [MSX 2](emulators/computers/msx-2) 🚧
+  - [MSX Turbo-R](emulators/computers/msx-turbo-r) 🚧
+  - [Oric Atmos](emulators/computers/oric-atmos) 🚧
+  - [PC-88](emulators/computers/pc-88) 🚧
+  - [PC-98](emulators/computers/pc-98) 🚧
+  - [Sam Coupé](emulators/computers/sam-coupe) 🚧
+  - [ScummVM](emulators/computers/scummvm)
+  - [Sharp X1](emulators/computers/sharp-x1) 🚧
+  - [Sharp X68000](emulators/computers/sharp-x68000) 🚧
+  - [Spectravideo SV-318](emulators/computers/spectravideo) 🚧
+  - [Thomson MO/TO](emulators/computers/thomson) 🚧
+  - [TI-99/4A](emulators/computers/ti-99) 🚧
+  - [TRS-80 CoCo](emulators/computers/trs80) 🚧
+  - [VIC-20](emulators/computers/vic-20) 🚧
+  - [Videopac+](emulators/computers/videopac-plus) 🚧
+  - [ZX Spectrum](emulators/computers/zx-spectrum) 🚧
+  - [ZX81](emulators/computers/zx81) 🚧
+- [콘솔](emulators/consoles)
+  - [32X](emulators/consoles/32x) 🚧
+  - [3DO](emulators/consoles/3do) 🚧
+  - [Amiga CD32](emulators/consoles/amiga-cd32) 🚧
+  - [Amiga CDTV](emulators/consoles/amiga-cdtv) 🚧
+  - [Atari 2600](emulators/consoles/atari-2600) 🚧
+  - [Atari 5200](emulators/consoles/atari-5200) 🚧
+  - [Atari 7800](emulators/consoles/atari-7800) 🚧
+  - [Atari Jaguar](emulators/consoles/atari-jaguar) 🚧
+  - [Channel F](emulators/consoles/channel-f) 🚧
+  - [ColecoVision](emulators/consoles/colecovision) 🚧
+  - [드림캐스트](emulators/consoles/dreamcast) 🚧
+  - [패미컴 디스크 시스템](emulators/consoles/fds) 🚧
+  - [게임큐브](emulators/consoles/gamecube) 🚧
+  - [GX4000](emulators/consoles/gx4000) 🚧
+  - [Intellivision](emulators/consoles/intellivision) 🚧
+  - [마스터 시스템](emulators/consoles/master-system) 🚧
+  - [메가 CD](emulators/consoles/mega-cd) 🚧
+  - [메가드라이브](emulators/consoles/megadrive) 🚧
+  - [Multivision](emulators/consoles/multivision) 🚧
+  - [네오지오](emulators/consoles/neo-geo) 🚧
+  - [네오지오 CD](emulators/consoles/neo-geo-cd) 🚧
+  - [닌텐도 64](emulators/consoles/nintendo-64) 🚧
+  - [닌텐도 64DD](emulators/consoles/nintendo-64dd) 🚧
+  - [패미컴 (NES)](emulators/consoles/nintendo-entertainment-system)
+  - [PC 엔진](emulators/consoles/pc-engine) 🚧
+  - [PC 엔진 CD](emulators/consoles/pc-engine-cd) 🚧
+  - [PC-FX](emulators/consoles/pc-fx) 🚧
+  - [플레이스테이션 1](emulators/consoles/playstation-1)
+  - [플레이스테이션 2](emulators/consoles/playstation-2) 🚧
+  - [Satellaview](emulators/consoles/satellaview) 🚧
+  - [새턴](emulators/consoles/saturn) 🚧
+  - [SG-1000](emulators/consoles/sg-1000) 🚧
+  - [Sufami](emulators/consoles/sufami) 🚧
+  - [슈퍼 카세트 비전](emulators/consoles/super-cassette-vision) 🚧
+  - [슈퍼 패미컴 (SNES)](emulators/consoles/super-nintendo-entertainment-system)
+  - [SuperGrafx](emulators/consoles/supergrafx) 🚧
+  - [Vectrex](emulators/consoles/vectrex) 🚧
+  - [Videopac / Odyssey](emulators/consoles/videopac-odyssey) 🚧
+  - [버추얼 보이](emulators/consoles/virtualboy) 🚧
+  - [Wii](emulators/consoles/wii) 🚧
+- [판타지 콘솔](emulators/fantasy) 🚧
+  - [EasyRPG](emulators/fantasy/easyrpg) 🚧
+  - [LowRes NX](emulators/fantasy/lowres-nx) 🚧
+  - [Lutro](emulators/fantasy/lutro) 🚧
+  - [OpenBOR](emulators/fantasy/openbor) 🚧
+  - [PICO-8](emulators/fantasy/pico-8) 🚧
+  - [Solarus](emulators/fantasy/solarus) 🚧
+  - [TIC-80](emulators/fantasy/tic-80) 🚧
+
+---
+
+**[🖥️ 하드웨어 호환성](hardware-compatibility)**
+- [호환 기기](hardware-compatibility/compatible-devices)
+  - [컨트롤러](hardware-compatibility/compatible-devices/controllers)
+  - [스크린](hardware-compatibility/compatible-devices/screens) 🚧
+  - [저장장치](hardware-compatibility/compatible-devices/storage) 🚧
+  - [USB 동글](hardware-compatibility/compatible-devices/usb-dongles) 🚧
+  - [WiFi 동글](hardware-compatibility/compatible-devices/wifi-dongles) 🚧
+- [에뮬레이터 호환성](hardware-compatibility/emulators-compatibility)
+- [Odroid C5](hardware-compatibility/odroid)
