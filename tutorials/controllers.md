@@ -1,3 +1,26 @@
 # 컨트롤러
 
-> 🚧 이 페이지는 아직 작성되지 않았습니다.
+RetroPangUI에서 컨트롤러를 연결하고 설정하는 방법을 안내합니다.
+
+---
+
+## 지원 컨트롤러
+
+[호환 컨트롤러 목록](../hardware-compatibility/compatible-devices/controllers)을 참고하세요.
+
+---
+
+## 컨트롤러 연결
+
+USB 컨트롤러는 연결만 하면 자동으로 인식됩니다.
+RetroPangUI의 gamepad-daemon이 P1~P4 슬롯에 자동 할당합니다.
+
+---
+
+## 튜토리얼 목록
+
+- [버튼 커스텀 설정](controllers/custom-buttons) — 시스템/게임별 버튼 매핑 변경
+- [컨트롤러 종류](controllers/controllers) — 특정 컨트롤러 연결 가이드
+- [컨트롤러 테스트](controllers/test-configuration) — 입력 확인 방법
+- [GPIO](controllers/gpio) — GPIO 기반 컨트롤러 (미구현)
+- [USB 인코더](controllers/usb-encoders) — USB 인코더 설정 (미구현)
