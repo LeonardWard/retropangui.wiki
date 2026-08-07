@@ -6,7 +6,7 @@ RetroPangUI는 개인 프로젝트로 개발된 오픈소스 레트로 게이밍
 
 ## 프로젝트
 
-- **GitHub**: [LeonardWard/retropangui-c5](https://github.com/LeonardWard/retropangui-c5)
+- **GitHub**: [LeonardWard/retropangui](https://github.com/LeonardWard/retropangui)
 - **라이선스**: 오픈소스 (각 구성 요소별 라이선스 적용)
 
 ---

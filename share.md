@@ -1,6 +1,15 @@
 # Share (파일 공유)
 
-Samba(SMB3)를 통해 네트워크로 파일을 공유합니다.
+Samba(SMB3, ksmbd)를 통해 네트워크로 파일을 공유합니다.
+
+---
+
+## 계정
+
+| 항목 | 값 |
+|------|-----|
+| 사용자 | `pangui` |
+| 비밀번호 | `pangui` |
 
 ---
 
@@ -8,28 +17,29 @@ Samba(SMB3)를 통해 네트워크로 파일을 공유합니다.
 
 ### Windows
 
-탐색기 주소창에 입력:
+**Win + R** 키로 실행 창을 연 뒤 아래 경로를 입력하세요. 컴퓨터 이름만 입력하면(`\\retropangui`) Windows(특히 Windows 11)의 네트워크 정책 때문에 접속이 안 될 수 있어, **공유 폴더 이름까지 붙여야** 합니다.
+
 ```
-\\retropangui-c5
+\\retropangui\SHARE
 ```
 
-또는 IP로 직접:
+호스트명이 안 먹히면 IP로:
 ```
-\\192.168.x.x
+\\192.168.x.x\SHARE
 ```
 
 ### Mac
 
 Finder → 이동 → 서버에 연결:
 ```
-smb://retropangui-c5
+smb://retropangui/SHARE
 ```
 
 ### Linux
 
 ```bash
 # nautilus 등 파일 관리자에서 열기
-smb://retropangui-c5/share
+smb://retropangui/SHARE
 ```
 
 ---
@@ -38,7 +48,7 @@ smb://retropangui-c5/share
 
 | 공유명 | 실제 경로 | 내용 |
 |--------|----------|------|
-| `share` | `/retropangui/share/` | ROM, BIOS, 세이브 등 전체 |
+| `SHARE` | `/retropangui/share/` | ROM, BIOS, 세이브 등 전체 |
 
 ---
 

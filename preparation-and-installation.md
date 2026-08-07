@@ -16,7 +16,7 @@ RetroPangUI를 Odroid C5에 설치하는 방법을 안내합니다.
 
 ## 1단계: 이미지 준비
 
-[GitHub Releases](https://github.com/LeonardWard/retropangui-c5/releases) 페이지에서 최신 `.img` 파일을 다운로드합니다.
+[GitHub Releases](https://github.com/LeonardWard/retropangui/releases) 페이지에서 최신 `.img` 파일을 다운로드합니다.
 
 ---
 

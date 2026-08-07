@@ -8,7 +8,7 @@
 
 | 항목 | 값 |
 |------|-----|
-| 주소 | `retropangui-c5.local` (또는 IP 직접 입력) |
+| 주소 | `retropangui.local` (또는 IP 직접 입력) |
 | 사용자 | `root` (또는 `pangui`) |
 | 비밀번호 | `pangui` |
 | 포트 | `22` |
@@ -16,13 +16,13 @@
 ### Windows (PowerShell 또는 명령 프롬프트)
 
 ```powershell
-ssh root@retropangui-c5.local
+ssh root@retropangui.local
 ```
 
 ### Mac / Linux (터미널)
 
 ```bash
-ssh root@retropangui-c5.local
+ssh root@retropangui.local
 ```
 
 ---
@@ -34,12 +34,12 @@ FileZilla, WinSCP, Cyberduck 등 SFTP 클라이언트를 사용합니다.
 | 항목 | 값 |
 |------|-----|
 | 프로토콜 | SFTP |
-| 호스트 | `retropangui-c5.local` |
+| 호스트 | `retropangui.local` |
 | 사용자 | `root` (또는 `pangui`) |
 | 비밀번호 | `pangui` |
 | 포트 | `22` |
 
-> Samba(SMB) 파일공유는 계정이 다릅니다 → [파일 관리](file-management) 참고.
+> Samba(SMB) 파일공유도 동일 계정(`pangui`/`pangui`)을 씁니다 → [Share](share) 참고.
 
 ---
 

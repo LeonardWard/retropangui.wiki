@@ -38,7 +38,7 @@ PC에 SD카드를 연결하면 `share` 드라이브로 인식됩니다 (exFAT).
 
 | 항목 | 값 |
 |------|----|
-| 호스트 | `sftp://retropangui-c5.local` |
+| 호스트 | `sftp://retropangui.local` |
 | 사용자 | `root` (또는 `pangui`) |
 | 비밀번호 | `pangui` |
 | 포트 | `22` |
@@ -47,23 +47,25 @@ PC에 SD카드를 연결하면 `share` 드라이브로 인식됩니다 (exFAT).
 
 ### 방법 3: Samba (Windows 탐색기)
 
-Windows 탐색기 주소창에 입력:
-```
-\\retropangui-c5
-```
-또는 IP 주소 직접 입력:
-```
-\\192.168.x.x
-```
+컴퓨터 이름만 입력하면(`\\retropangui`) Windows(특히 Windows 11)의 네트워크 검색·게스트 폴백 정책 때문에 접속이 안 되는 경우가 많습니다. **공유 폴더 이름까지 붙여서** 접속하세요.
 
-`share` 폴더가 보입니다. 드래그 앤 드롭으로 파일을 전송하세요.
+1. **Win + R** 키를 눌러 실행 창을 엽니다
+2. 아래 경로를 입력하고 Enter:
+   ```
+   \\retropangui\SHARE
+   ```
+   호스트명이 안 먹히면 IP로:
+   ```
+   \\192.168.x.x\SHARE
+   ```
+3. 계정 정보를 물어보면 아래 표 값을 입력
 
 | 항목 | 값 |
 |------|----|
 | 사용자 | `pangui` |
-| 비밀번호 | `odroid` |
+| 비밀번호 | `pangui` |
 
-> Samba(SMB) 계정은 SSH/SFTP 계정과 다릅니다 - 위 표를 사용하세요.
+> Samba(SMB) 계정은 SSH/SFTP와 동일한 `pangui`/`pangui`를 씁니다.
 
 ---
 

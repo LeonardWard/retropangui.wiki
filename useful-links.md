@@ -4,9 +4,9 @@
 
 ## RetroPangUI
 
-- [GitHub 레포지토리](https://github.com/LeonardWard/retropangui-c5)
-- [릴리즈 페이지](https://github.com/LeonardWard/retropangui-c5/releases)
-- [이슈 트래커](https://github.com/LeonardWard/retropangui-c5/issues)
+- [GitHub 레포지토리](https://github.com/LeonardWard/retropangui)
+- [릴리즈 페이지](https://github.com/LeonardWard/retropangui/releases)
+- [이슈 트래커](https://github.com/LeonardWard/retropangui/issues)
 
 ---
 

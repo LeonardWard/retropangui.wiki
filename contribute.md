@@ -6,7 +6,7 @@ RetroPangUI는 오픈소스 프로젝트입니다. 누구나 기여할 수 있�
 
 ## 버그 신고
 
-[GitHub Issues](https://github.com/LeonardWard/retropangui-c5/issues)에 버그를 신고해 주세요.
+[GitHub Issues](https://github.com/LeonardWard/retropangui/issues)에 버그를 신고해 주세요.
 
 버그 신고 시 포함할 내용:
 - RetroPangUI 버전

@@ -22,7 +22,7 @@
 ## 네트워크(SSH/Samba)에 접속이 안 돼요
 
 - 기기가 같은 네트워크(같은 공유기)에 연결돼 있는지 확인
-- mDNS(`retropangui-c5.local`)가 안 되면 [IP 주소 찾기](discover-ip)로 IP를 직접 확인
+- mDNS(`retropangui.local`)가 안 되면 [IP 주소 찾기](discover-ip)로 IP를 직접 확인
 
 ## 컨트롤러가 인식 안 돼요
 
