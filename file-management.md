@@ -52,11 +52,11 @@ PC에 SD카드를 연결하면 `share` 드라이브로 인식됩니다 (exFAT).
 1. **Win + R** 키를 눌러 실행 창을 엽니다
 2. 아래 경로를 입력하고 Enter:
    ```
-   \\retropangui\SHARE
+   \\retropangui\share
    ```
    호스트명이 안 먹히면 IP로:
    ```
-   \\192.168.x.x\SHARE
+   \\192.168.x.x\share
    ```
 3. 계정 정보를 물어보면 아래 표 값을 입력
 

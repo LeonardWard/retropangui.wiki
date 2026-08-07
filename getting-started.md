@@ -48,9 +48,9 @@ Share 파티션(`/retropangui/share/roms/`)에 ROM 파일을 넣으면 됩니다
 |------|------|
 | SD카드 직접 | PC에서 SD카드의 `share` 드라이브 → `roms/` 폴더에 복사 |
 | SFTP | FileZilla 등으로 `sftp://root@retropangui.local` 접속 후 전송 |
-| Samba | Windows 탐색기(Win+R)에서 `\\retropangui\SHARE` 접속 |
+| Samba | Windows 탐색기(Win+R)에서 `\\retropangui\share` 접속 |
 
-SFTP·Samba 계정 모두 `pangui`/`pangui`입니다(SSH root 계정과는 별개). Samba는 컴퓨터 이름만으로 접속이 안 될 수 있어 공유 폴더 이름(`\SHARE`)까지 붙여야 합니다 - 자세한 내용은 [파일 관리](file-management)를 참고하세요.
+SFTP·Samba 계정 모두 `pangui`/`pangui`입니다(SSH root 계정과는 별개). Samba는 컴퓨터 이름만으로 접속이 안 될 수 있어 공유 폴더 이름(`\share`)까지 붙여야 합니다 - 자세한 내용은 [파일 관리](file-management)를 참고하세요.
 
 ROM을 추가한 후 ES에서 **Start → 게임 목록 업데이트**를 실행하세요.
 

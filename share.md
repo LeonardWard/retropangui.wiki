@@ -20,26 +20,26 @@ Samba(SMB3, ksmbd)를 통해 네트워크로 파일을 공유합니다.
 **Win + R** 키로 실행 창을 연 뒤 아래 경로를 입력하세요. 컴퓨터 이름만 입력하면(`\\retropangui`) Windows(특히 Windows 11)의 네트워크 정책 때문에 접속이 안 될 수 있어, **공유 폴더 이름까지 붙여야** 합니다.
 
 ```
-\\retropangui\SHARE
+\\retropangui\share
 ```
 
 호스트명이 안 먹히면 IP로:
 ```
-\\192.168.x.x\SHARE
+\\192.168.x.x\share
 ```
 
 ### Mac
 
 Finder → 이동 → 서버에 연결:
 ```
-smb://retropangui/SHARE
+smb://retropangui/share
 ```
 
 ### Linux
 
 ```bash
 # nautilus 등 파일 관리자에서 열기
-smb://retropangui/SHARE
+smb://retropangui/share
 ```
 
 ---
@@ -50,7 +50,7 @@ smb://retropangui/SHARE
 |--------|----------|------|
 | `SHARE` | `/retropangui/share/` | ROM, BIOS, 세이브 등 전체 |
 
-> 공유명은 대소문자를 구분하지 않습니다 - `\\retropangui\SHARE`, `\\retropangui\share` 둘 다 실기기에서 접속 확인됨(2026-08-07).
+> 공유명은 대소문자를 구분하지 않습니다 - 실제 설정값은 `SHARE`(대문자)지만 `\\retropangui\share`(소문자)로 입력해도 그대로 접속됩니다(실기기 확인, 2026-08-07).
 
 ---
 
