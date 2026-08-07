@@ -60,7 +60,7 @@
   - [버튼 커스텀 설정](custom-buttons)
     - [에뮬레이터별 커스텀 설정](per-emulator-config) 🚧
     - [컨트롤러 매핑 커스터마이징](customize-mapping)
-    - [N64 컨트롤러 설정](n64-config) 🚧
+    - [N64 컨트롤러 설정](n64-config)
   - [컨트롤러 종류](controllers-controllers)
     - [iPega 컨트롤러 연결](ipega) 🚧
     - [닌텐도 온라인 무선 컨트롤러](nintendo-online) 🚧
@@ -94,7 +94,7 @@
     - [ROM 이름 태그](rom-name-tags)
     - [합법적인 무료 ROM](free-roms)
   - [가이드](guides)
-    - [32X](guides-32x) 🚧
+    - [32X](guides-32x)
     - [64DD](64dd) 🚧
     - [아미가](amiga) 🚧
     - [아타리 재규어](guides-atari-jaguar) 🚧
@@ -106,14 +106,14 @@
       - [DOSBox에서 마우스 사용](mouse) 🚧
     - [Dragon 32/64](guides-dragon32) 🚧
     - [드림캐스트](guides-dreamcast) 🚧
-    - [패미컴 디스크 시스템](guides-fds) 🚧
-    - [FBNeo](fbneo) 🚧
+    - [패미컴 디스크 시스템](guides-fds)
+    - [FBNeo](fbneo)
     - [게임보이](game-boy) 🚧
     - [게임큐브 / Wii](gamecube-wii) 🚧
     - [Sega Model 3](model-3) 🚧
-    - [네오지오](guides-neo-geo) 🚧
-    - [네오지오 CD](guides-neo-geo-cd) 🚧
-    - [닌텐도 64](guides-nintendo-64) 🚧
+    - [네오지오](guides-neo-geo)
+    - [네오지오 CD](guides-neo-geo-cd)
+    - [닌텐도 64](guides-nintendo-64)
     - [플레이스테이션 1](guides-playstation-1)
       - [BIOS 파일 준비](bios)
       - [멀티디스크 관리 (M3U)](multidisc-m3u)
@@ -164,7 +164,7 @@
 ---
 
 **[🔨 고급 사용법](advanced-usage)**
-- [아케이드 설정](advanced-usage-arcade) 🚧
+- [아케이드 설정](advanced-usage-arcade)
 - [설정 오버라이드](configuration-override)
   - [RetroArch 오버라이드](retroarch-overrides)
 - [테마 만들기](create-theme) 🚧
@@ -178,11 +178,11 @@
 ---
 
 **[🎮 에뮬레이터](emulators)**
-- [아케이드](emulators-arcade) 🚧
+- [아케이드](emulators-arcade)
   - [Atomiswave](atomiswave) 🚧
   - [Daphne](arcade-daphne) 🚧
-  - [Final Burn Neo](final-burn-neo) 🚧
-  - [MAME](arcade-mame) 🚧
+  - [Final Burn Neo](final-burn-neo)
+  - [MAME](arcade-mame)
   - [Naomi](arcade-naomi) 🚧
   - [Naomi GD-ROM](naomi-gd-rom) 🚧
   - [Sega Model 3](sega-model-3) 🚧
@@ -199,12 +199,12 @@
   - [DOS](computers-dos)
   - [Dragon 32/64](computers-dragon32) 🚧
   - [Elektronika BK](elektronika-bk) 🚧
-  - [MSX 1](msx-1) 🚧
-  - [MSX 2](msx-2) 🚧
+  - [MSX 1](msx-1)
+  - [MSX 2](msx-2)
   - [MSX Turbo-R](msx-turbo-r)
   - [Oric Atmos](oric-atmos) 🚧
-  - [PC-88](pc-88) 🚧
-  - [PC-98](pc-98) 🚧
+  - [PC-88](pc-88)
+  - [PC-98](pc-98)
   - [Sam Coupé](sam-coupe) 🚧
   - [ScummVM](computers-scummvm)
   - [Sharp X1](sharp-x1) 🚧
@@ -218,7 +218,7 @@
   - [ZX Spectrum](computers-zx-spectrum) 🚧
   - [ZX81](zx81) 🚧
 - [콘솔](consoles)
-  - [32X](consoles-32x) 🚧
+  - [32X](consoles-32x)
   - [3DO](3do) 🚧
   - [Amiga CD32](amiga-cd32) 🚧
   - [Amiga CDTV](amiga-cdtv) 🚧
@@ -229,17 +229,17 @@
   - [Channel F](channel-f) 🚧
   - [ColecoVision](colecovision) 🚧
   - [드림캐스트](consoles-dreamcast) 🚧
-  - [패미컴 디스크 시스템](consoles-fds) 🚧
+  - [패미컴 디스크 시스템](consoles-fds)
   - [게임큐브](gamecube) 🚧
   - [GX4000](gx4000) 🚧
   - [Intellivision](intellivision) 🚧
   - [마스터 시스템](master-system) 🚧
-  - [메가 CD](mega-cd) 🚧
-  - [메가드라이브](megadrive) 🚧
+  - [메가 CD](mega-cd)
+  - [메가드라이브](megadrive)
   - [Multivision](multivision) 🚧
-  - [네오지오](consoles-neo-geo) 🚧
-  - [네오지오 CD](consoles-neo-geo-cd) 🚧
-  - [닌텐도 64](consoles-nintendo-64) 🚧
+  - [네오지오](consoles-neo-geo)
+  - [네오지오 CD](consoles-neo-geo-cd)
+  - [닌텐도 64](consoles-nintendo-64)
   - [닌텐도 64DD](nintendo-64dd) 🚧
   - [패미컴 (NES)](nintendo-entertainment-system)
   - [PC 엔진](pc-engine) 🚧
@@ -248,7 +248,7 @@
   - [플레이스테이션 1](consoles-playstation-1)
   - [플레이스테이션 2](consoles-playstation-2) 🚧
   - [Satellaview](satellaview) 🚧
-  - [새턴](saturn) 🚧
+  - [새턴](saturn)
   - [SG-1000](sg-1000) 🚧
   - [Sufami](sufami) 🚧
   - [슈퍼 카세트 비전](super-cassette-vision) 🚧
