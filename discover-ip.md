@@ -9,7 +9,7 @@ Odroid C5의 IP 주소를 확인하는 방법입니다.
 같은 네트워크에 있다면 IP 주소 없이 이름으로 접속할 수 있습니다:
 
 ```
-retropangui-c5.lan
+retropangui-c5.local
 ```
 
 Windows에서 mDNS가 안 된다면 [Bonjour](https://support.apple.com/kb/DL999)를 설치하세요.

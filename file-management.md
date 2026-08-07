@@ -38,9 +38,9 @@ PC에 SD카드를 연결하면 `share` 드라이브로 인식됩니다 (exFAT).
 
 | 항목 | 값 |
 |------|----|
-| 호스트 | `sftp://retropangui-c5.lan` |
-| 사용자 | `root` |
-| 비밀번호 | `odroid` |
+| 호스트 | `sftp://retropangui-c5.local` |
+| 사용자 | `root` (또는 `pangui`) |
+| 비밀번호 | `pangui` |
 | 포트 | `22` |
 
 [FileZilla](https://filezilla-project.org/) 등 SFTP 클라이언트로 네트워크를 통해 파일을 전송합니다.
@@ -57,6 +57,13 @@ Windows 탐색기 주소창에 입력:
 ```
 
 `share` 폴더가 보입니다. 드래그 앤 드롭으로 파일을 전송하세요.
+
+| 항목 | 값 |
+|------|----|
+| 사용자 | `pangui` |
+| 비밀번호 | `odroid` |
+
+> Samba(SMB) 계정은 SSH/SFTP 계정과 다릅니다 - 위 표를 사용하세요.
 
 ---
 
