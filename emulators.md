@@ -9,4 +9,5 @@ RetroPangUI가 지원하는 시스템 목록입니다. 실제 지원 여부는 �
 - [아케이드](emulators-arcade)
 - [컴퓨터](computers)
 - [콘솔](consoles)
-- [판타지 콘솔](fantasy) 🚧
+- [판타지 콘솔](fantasy)
+- [게임 엔진](game-engines)

@@ -260,13 +260,14 @@
   - [버추얼 보이](virtualboy) 🚧
   - [Wii](wii) 🚧
 - [판타지 콘솔](fantasy)
-  - [EasyRPG](easyrpg) 🚧
   - [LowRes NX](lowres-nx) 🚧
   - [Lutro](lutro) 🚧
-  - [OpenBOR](openbor) 🚧
   - [PICO-8](pico-8) 🚧
-  - [Solarus](solarus) 🚧
   - [TIC-80](fantasy-tic-80) 🚧
+- [게임 엔진](game-engines)
+  - [EasyRPG](easyrpg) 🚧
+  - [OpenBOR](openbor) 🚧
+  - [Solarus](solarus) 🚧
 
 ---
 
