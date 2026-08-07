@@ -1,42 +1,25 @@
 # 수동 업데이트 (OTA)
 
-네트워크 없이 수동으로 업데이트하는 방법입니다.
+네트워크 서버 없이 USB로 직접 업데이트하는 방법입니다.
 
 ---
 
-## 업데이트 파일 준비
+## 준비물
 
-GitHub Releases에서 `.squashfs` 파일을 다운로드합니다.
+`.squashfs` 업데이트 파일 — 배포처(예: GitHub Releases)에서 받은 파일의 이름을 정확히 다음과 같이 맞춰야 합니다(버전 번호 없이):
 
----
-
-## USB로 전송 후 적용
-
-1. `.squashfs` 파일을 USB에 복사
-2. Odroid C5에 USB 연결 후 SSH 접속
-3. 아래 명령 실행:
-
-```bash
-# USB 마운트 (자동 마운트 안 된 경우)
-mkdir -p /mnt/usb
-mount /dev/sda1 /mnt/usb
-
-# 업데이트 파일 복사
-cp /mnt/usb/retropangui-odroidc5-x.x.squashfs /boot/update/retropangui.update
-
-# SHA256 검증 파일도 복사 (있는 경우)
-cp /mnt/usb/retropangui-odroidc5-x.x.squashfs.sha256 /boot/update/retropangui.update.sha256
-
-# 재부팅하면 자동 적용
-reboot
+```
+retropangui-odroidc5.squashfs
+retropangui-odroidc5.sha256   ← 무결성 검증용, 있으면 자동으로 확인됨(선택)
 ```
 
 ---
 
-## 롤백
+## 적용 방법
 
-업데이트 실패 시 이전 버전으로 복구:
-```bash
-mv /boot/retropangui.squashfs.old /boot/retropangui.squashfs
-reboot
-```
+1. 위 파일들을 USB 드라이브 **루트**에 복사
+2. USB를 Odroid C5에 꽂기
+3. ES에서 **Start → SYSTEM SETTINGS → UPDATES & DOWNLOADS** 진입 — USB 파일을 자동으로 발견해서 설치 여부를 물어봅니다
+4. "설치" 선택 → 완료 후 자동 재부팅
+
+SSH 접속이나 수동 파일 복사가 필요 없습니다. 자세한 흐름은 [업데이트 관리자 (OTA)](update-manager)를 참고하세요.
