@@ -1,7 +1,7 @@
 # RetroPangUI 위키에 오신 걸 환영합니다!
 
-RetroPangUI는 **Odroid C5** 기반의 레트로 게이밍 OS입니다.
-EmulationStation + RetroArch + Kodi를 통합하여 클래식 게임들을 편리하게 즐길 수 있습니다.
+RetroPangUI는 **Odroid C5** 부터 시작하는 레트로 게이밍 OS입니다.
+EmulationStation + RetroArch + Kodi를 통합하여 클래식 게임과 미디어를 TV 앞에서 편리하게 즐길 수 있도록 만들어졌습니다.
 
 ---
 
