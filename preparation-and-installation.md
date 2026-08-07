@@ -31,13 +31,13 @@ RetroPangUI를 Odroid C5에 설치하는 방법을 안내합니다.
 
 ### dd 명령어 (Linux)
 
-/dev/sdX 는 실제 SD카드 장치로 변경 (lsblk 로 확인)
 ```bash
 
 sudo dd if=retropangui-odroidc5-x.x.img of=/dev/sdX bs=4M status=progress conv=fsync
 ```
 
 > ⚠️ `of=` 에 잘못된 장치를 지정하면 데이터가 손실됩니다. 반드시 확인 후 진행하세요.
+> /dev/sdX 는 실제 SD카드 장치로 변경 (lsblk 로 확인)
 
 ---
 
