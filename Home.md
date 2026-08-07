@@ -21,10 +21,10 @@ Buildroot 기반의 경량 레트로 게이밍 OS로, 다음을 기본 포함합
 
 ## 처음이라면?
 
-1. **[준비 및 설치](basic-usage/preparation-and-installation)** — 이미지를 SD카드에 설치
-2. **[시작하기](basic-usage/getting-started)** — 첫 부팅과 기본 설정
-3. **[파일 관리](basic-usage/file-management)** — ROM, BIOS 파일 전송
-4. **[컨트롤러](tutorials/controllers)** — 패드 연결 및 설정
+1. **[준비 및 설치](preparation-and-installation)** — 이미지를 SD카드에 설치
+2. **[시작하기](getting-started)** — 첫 부팅과 기본 설정
+3. **[파일 관리](file-management)** — ROM, BIOS 파일 전송
+4. **[컨트롤러](tutorials-controllers)** — 패드 연결 및 설정
 
 ---
 
@@ -42,6 +42,6 @@ Buildroot 기반의 경량 레트로 게이밍 OS로, 다음을 기본 포함합
 
 ## 도움이 필요하다면
 
-- 문제가 생겼다면 → [문제 해결](tutorials/troubleshooting)
-- 모르는 용어가 있다면 → [용어집](basic-usage/glossary)
+- 문제가 생겼다면 → [문제 해결](tutorials-troubleshooting)
+- 모르는 용어가 있다면 → [용어집](glossary)
 - 버그 신고 / 기능 요청 → [GitHub Issues](https://github.com/LeonardWard/retropangui-c5/issues)

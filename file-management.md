@@ -73,4 +73,4 @@ Windows 탐색기 주소창에 입력:
 일부 에뮬레이터는 BIOS 파일이 필요합니다.
 `/retropangui/share/bios/` 폴더에 BIOS 파일을 넣으세요.
 
-각 시스템별 필요한 BIOS 파일은 해당 [에뮬레이터](../emulators) 페이지를 참고하세요.
+각 시스템별 필요한 BIOS 파일은 해당 [에뮬레이터](emulators) 페이지를 참고하세요.

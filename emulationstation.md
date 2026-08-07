@@ -52,4 +52,4 @@ EmulationStation(ES)은 RetroPangUI의 게임 프론트엔드입니다.
 시스템을 선택하면 ROM 목록이 표시됩니다.
 ROM을 선택하고 **A**를 누르면 RetroArch로 게임이 실행됩니다.
 
-게임 중 조작은 [게임 중 단축키](special-commands/in-game)를 참고하세요.
+게임 중 조작은 [게임 중 단축키](in-game)를 참고하세요.

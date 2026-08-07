@@ -27,4 +27,4 @@ ES에서 DOS 게임 폴더 또는 ZIP 파일을 선택하면 DOSBox Pure가 실�
 
 ## 관련 페이지
 
-- [DOSBox로 DOS 게임 실행](dos/dosbox)
+- [DOSBox로 DOS 게임 실행](dosbox)

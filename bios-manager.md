@@ -10,7 +10,7 @@
 /retropangui/share/bios/
 ```
 
-PC에서 파일 전송 시 SFTP 또는 Samba를 이용합니다. → [파일 관리](../file-management)
+PC에서 파일 전송 시 SFTP 또는 Samba를 이용합니다. → [파일 관리](file-management)
 
 ---
 

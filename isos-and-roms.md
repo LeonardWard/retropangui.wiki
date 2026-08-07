@@ -31,6 +31,6 @@ ROM은 게임 카트리지나 디스크의 데이터를 디지털로 보관한 �
 
 ## 더 알아보기
 
-- [ROM 그룹의 종류](isos-and-roms/rom-groups)
-- [추천 롬셋](isos-and-roms/romsets)
+- [ROM 그룹의 종류](rom-groups)
+- [추천 롬셋](romsets)
 - [합법적인 무료 ROM](free-roms)

@@ -27,4 +27,4 @@ RetroPangUI에는 **retropangui-slate** 테마가 기본으로 포함되어 있�
 
 ## 커스텀 테마 만들기
 
-테마 제작에 관한 자세한 내용은 [테마 만들기](../../advanced-usage/create-theme)를 참고하세요.
+테마 제작에 관한 자세한 내용은 [테마 만들기](create-theme)를 참고하세요.

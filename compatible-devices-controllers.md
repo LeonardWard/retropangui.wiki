@@ -43,4 +43,4 @@ RetroPangUI는 gamepad-daemon을 통해 P1~P4 슬롯을 자동 할당합니다:
 
 ## 컨트롤러가 인식 안 될 때
 
-→ [컨트롤러 테스트](../../tutorials/controllers/test-configuration/jstest) 참고
+→ [컨트롤러 테스트](jstest) 참고

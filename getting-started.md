@@ -15,7 +15,7 @@ ROM이 없으면 시스템 목록이 비어있습니다. [파일 관리](file-ma
 - **B (또는 ○)**: 뒤로
 - **Start**: 메뉴 열기
 
-자세한 내용은 [EmulationStation 사용법](getting-started/emulationstation)을 참고하세요.
+자세한 내용은 [EmulationStation 사용법](emulationstation)을 참고하세요.
 
 ---
 
@@ -24,7 +24,7 @@ ROM이 없으면 시스템 목록이 비어있습니다. [파일 관리](file-ma
 유선 LAN 케이블을 연결하면 자동으로 IP를 할당받습니다.
 접속 주소: **`retropangui-c5.lan`** (mDNS 지원 환경)
 
-IP 주소를 직접 확인하려면 → [IP 주소 찾기](../tutorials/network/ip/discover-ip)
+IP 주소를 직접 확인하려면 → [IP 주소 찾기](discover-ip)
 
 ---
 
@@ -36,7 +36,7 @@ IP 주소를 직접 확인하려면 → [IP 주소 찾기](../tutorials/network/
 비밀번호: odroid
 ```
 
-자세한 내용은 [접근 (SSH / SFTP)](../tutorials/system/access)를 참고하세요.
+자세한 내용은 [접근 (SSH / SFTP)](access)를 참고하세요.
 
 ---
 
@@ -58,7 +58,7 @@ ROM을 추가한 후 ES에서 **Start → 게임 목록 업데이트**를 실행
 
 ## 더 알아보기
 
-- [EmulationStation 사용법](getting-started/emulationstation)
-- [설정 파일](getting-started/retropangui-conf)
-- [특수 명령어 (핫키)](getting-started/special-commands)
-- [업데이트](getting-started/update)
+- [EmulationStation 사용법](emulationstation)
+- [설정 파일](retropangui-conf)
+- [특수 명령어 (핫키)](special-commands)
+- [업데이트](update)

@@ -45,4 +45,4 @@ jstest /dev/input/js0
 
 1. USB를 다시 꽂아보세요
 2. `dmesg | tail -20` 으로 커널 인식 로그를 확인하세요
-3. [문제 해결](../../troubleshooting)을 참고하세요
+3. [문제 해결](tutorials-troubleshooting)을 참고하세요

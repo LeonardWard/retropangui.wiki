@@ -39,4 +39,4 @@ reboot
 ## 수동 업데이트
 
 네트워크 없이 USB 등으로 수동 업데이트하는 방법은
-[수동 업데이트 (OTA)](../../advanced-usage/manual-update)를 참고하세요.
+[수동 업데이트 (OTA)](manual-update)를 참고하세요.

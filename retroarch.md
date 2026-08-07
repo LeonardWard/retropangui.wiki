@@ -43,4 +43,4 @@ RetroArch의 고급 설정을 안내합니다.
 ## 설정 오버라이드
 
 특정 코어나 게임에만 설정을 다르게 적용하려면 →
-[설정 오버라이드](configuration-override/retroarch-overrides) 참고
+[설정 오버라이드](retroarch-overrides) 참고

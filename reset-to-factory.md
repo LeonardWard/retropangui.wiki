@@ -24,4 +24,4 @@ reboot
 
 > ⚠️ ROM, 세이브 파일, 스크린샷 등 Share 파티션의 데이터는 별도로 백업하세요.
 
-→ [준비 및 설치](../preparation-and-installation)
+→ [준비 및 설치](preparation-and-installation)

@@ -36,4 +36,4 @@ ES에서 ScummVM 시스템을 선택하면 설치된 게임 목록이 표시됩�
 
 ## 관련 페이지
 
-- [FAQ](scummvm/faq)
+- [FAQ](faq)
