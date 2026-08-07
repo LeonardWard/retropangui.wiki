@@ -90,7 +90,7 @@
       - [ROM 그룹의 종류](rom-groups)
       - [추천 롬셋](romsets)
       - [ROM 정리 및 업데이트](sort-roms) 🚧
-    - [셰이더 설정](shaders) 🚧
+    - [셰이더 설정](shaders)
     - [ROM 이름 태그](rom-name-tags)
     - [합법적인 무료 ROM](free-roms)
   - [가이드](guides)
@@ -103,7 +103,7 @@
     - [Daphne](guides-daphne) 🚧
     - [DOS](guides-dos)
       - [DOSBox로 DOS 게임 실행](dosbox)
-      - [DOSBox에서 마우스 사용](mouse) 🚧
+      - [DOSBox에서 마우스 사용](mouse)
     - [Dragon 32/64](guides-dragon32) 🚧
     - [드림캐스트](guides-dreamcast) 🚧
     - [패미컴 디스크 시스템](guides-fds)
@@ -117,10 +117,10 @@
     - [플레이스테이션 1](guides-playstation-1)
       - [BIOS 파일 준비](bios)
       - [멀티디스크 관리 (M3U)](multidisc-m3u)
-      - [멀티디스크 관리 (PBP)](multidisc-pbp) 🚧
+      - [멀티디스크 관리 (PBP)](multidisc-pbp)
       - [아날로그 모드 활성화](analog-mode)
-      - [메모리 카드 관리](memory-cards) 🚧
-      - [디스크 파일 변환](disc-conversion) 🚧
+      - [메모리 카드 관리](memory-cards)
+      - [디스크 파일 변환](disc-conversion)
     - [플레이스테이션 2](guides-playstation-2) 🚧
     - [ScummVM](guides-scummvm)
       - [FAQ](faq)
@@ -133,18 +133,18 @@
     - [ZX Spectrum](guides-zx-spectrum) 🚧
   - [Moonlight](moonlight) 🚧
 - [네트워크](network)
-  - [블루투스](bluetooth) 🚧
+  - [블루투스](bluetooth)
   - [IP](ip)
     - [IP 주소 찾기](discover-ip)
-    - [고정 IP 설정](static-ip) 🚧
+    - [고정 IP 설정](static-ip)
   - [Share (파일 공유)](share)
-  - [WiFi](wifi) 🚧
+  - [WiFi](wifi)
 - [기타](others) 🚧
 - [시스템](system)
   - [접근 (SSH / SFTP)](access)
-  - [백업 및 복제](backups) 🚧
+  - [백업 및 복제](backups)
   - [설치](installation)
-  - [수정](modification) 🚧
+  - [수정](modification)
 - [문제 해결](tutorials-troubleshooting)
 - [유틸리티](utilities)
   - [DAT 관리](dat-management) 🚧
