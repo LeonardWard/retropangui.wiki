@@ -1,3 +1,4 @@
 # USB 인코더
 
-> 🚧 이 페이지는 아직 작성되지 않았습니다.
+- [USB 키보드 인코더](keyboard-encoder) 🚧
+- [Xin-Mo 컨트롤러 설정](xin-mo) 🚧

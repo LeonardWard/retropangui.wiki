@@ -1,3 +1,11 @@
 # 호환 기기
 
-> 🚧 이 페이지는 아직 작성되지 않았습니다.
+---
+
+## 이 섹션에서
+
+- [컨트롤러](compatible-devices-controllers)
+- [스크린](screens) 🚧
+- [저장장치](storage) 🚧
+- [USB 동글](usb-dongles) 🚧
+- [WiFi 동글](wifi-dongles) 🚧

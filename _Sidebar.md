@@ -29,11 +29,11 @@
   - [내장 스크래퍼](internal-scraper) 🚧
   - [Kodi 미디어 센터](kodi)
     - [리모컨 사용](remote-control) 🚧
-  - [라이트건](lightgun) 🚧
+  - [라이트건](lightgun)
     - [캘리브레이션](calibration) 🚧
     - [게임 호환성 목록](games-compatibility) 🚧
     - [고급 사용자용](for-advanced-users) 🚧
-  - [넷플레이](netplay) 🚧
+  - [넷플레이](netplay)
     - [설정](configuration) 🚧
     - [Dolphin 안내](dolphin) 🚧
     - [Libretro 안내](libretro) 🚧
@@ -68,7 +68,7 @@
     - [스마트폰으로 플레이](smartphone) 🚧
     - [PS3 컨트롤러 드라이버](ps3-driver) 🚧
     - [XArcade 사용](xarcade) 🚧
-  - [GPIO](gpio) 🚧
+  - [GPIO](gpio)
     - [GPIO 컨트롤러](gpio-controllers) 🚧
     - [GPIO 버튼으로 에뮬 종료](gpio-close-emulator) 🚧
     - [GPIO 키보드 입력](gpio-keyboard) 🚧
@@ -77,7 +77,7 @@
     - [gamecon으로 오리지널 패드](gamecon) 🚧
   - [컨트롤러 테스트](test-configuration)
     - [SDL2 jstest로 테스트](jstest)
-  - [USB 인코더](usb-encoders) 🚧
+  - [USB 인코더](usb-encoders)
     - [USB 키보드 인코더](keyboard-encoder) 🚧
     - [Xin-Mo 컨트롤러 설정](xin-mo) 🚧
 - [프론트엔드 커스터마이징](frontend-customization)
@@ -259,7 +259,7 @@
   - [Videopac / Odyssey](videopac-odyssey) 🚧
   - [버추얼 보이](virtualboy) 🚧
   - [Wii](wii) 🚧
-- [판타지 콘솔](fantasy) 🚧
+- [판타지 콘솔](fantasy)
   - [EasyRPG](easyrpg) 🚧
   - [LowRes NX](lowres-nx) 🚧
   - [Lutro](lutro) 🚧

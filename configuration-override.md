@@ -1,3 +1,3 @@
 # 설정 오버라이드
 
-> 🚧 이 페이지는 아직 작성되지 않았습니다.
+- [RetroArch 오버라이드](retroarch-overrides)

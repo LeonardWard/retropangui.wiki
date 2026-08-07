@@ -1,3 +1,5 @@
 # 넷플레이
 
-> 🚧 이 페이지는 아직 작성되지 않았습니다.
+- [설정](configuration) 🚧
+- [Dolphin 안내](dolphin) 🚧
+- [Libretro 안내](libretro) 🚧

@@ -1,3 +1,4 @@
 # ROM 관리
 
-> 🚧 이 페이지는 아직 작성되지 않았습니다.
+- [ROM MD5 체크섬 확인](md5-check) 🚧
+- [Romulus ROM 매니저](romulus) 🚧
