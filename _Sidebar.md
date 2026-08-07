@@ -25,7 +25,7 @@
 - [용어집](glossary)
 - [기능](features)
   - [BIOS 관리자](bios-manager)
-  - [부팅 영상](boot-videos) 🚧
+  - [부팅 영상](boot-videos)
   - [내장 스크래퍼](internal-scraper) 🚧
   - [Kodi 미디어 센터](kodi)
     - [리모컨 사용](remote-control) 🚧

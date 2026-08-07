@@ -11,7 +11,7 @@ RetroPangUI의 부가 기능들입니다.
 - [초기화](reset-to-factory)
 - [업데이트 관리자 (OTA)](update-manager)
 - [저장장치 관리](storage-management)
-- [부팅 영상](boot-videos) 🚧
+- [부팅 영상](boot-videos)
 - [내장 스크래퍼](internal-scraper) 🚧
 - [라이트건](lightgun) 🚧
 - [넷플레이](netplay) 🚧
