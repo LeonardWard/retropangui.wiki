@@ -50,6 +50,8 @@ smb://retropangui/SHARE
 |--------|----------|------|
 | `SHARE` | `/retropangui/share/` | ROM, BIOS, 세이브 등 전체 |
 
+> 공유명은 대소문자를 구분하지 않습니다 - `\\retropangui\SHARE`, `\\retropangui\share` 둘 다 실기기에서 접속 확인됨(2026-08-07).
+
 ---
 
 ## Samba 활성화/비활성화
