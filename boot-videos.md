@@ -8,7 +8,8 @@ RetroPangUI는 커널 부팅 직후, EmulationStation이 뜨기 전에 짧은 �
 
 | 항목 | 값 |
 |------|-----|
-| 파일 | `/usr/share/retropangui/splash/splash.mp4` |
+| 기본 파일 | `/usr/share/retropangui/splash/splash.mp4` |
+| 사용자 폴더 | `/retropangui/share/splash/` |
 | 재생 방식 | `mpv --vo=drm`(하드웨어 DRM 출력) |
 | 해상도 | 항상 720p60Hz 고정 |
 
@@ -18,4 +19,13 @@ RetroPangUI는 커널 부팅 직후, EmulationStation이 뜨기 전에 짧은 �
 
 ## 커스터마이징
 
-빌드 시점에 `board/odroidc5/splash/splash.mp4` 파일을 설치하는 방식이라, 영상을 바꾸려면 빌드 소스를 직접 수정해야 합니다. 사용자가 기기에서 직접 교체할 수 있는 설정 메뉴는 없습니다.
+`/retropangui/share/splash/`에 `.mp4` 파일을 하나 이상 넣으면, 부팅할 때마다 그중 하나를 무작위로 골라 재생합니다. 폴더가 비어 있으면 기본 영상이 재생됩니다.
+
+```
+/retropangui/share/splash/
+├── intro1.mp4
+├── intro2.mp4
+└── intro3.mp4
+```
+
+[SD카드 직접 연결·SFTP·Samba](file-management) 어느 방법으로든 파일을 넣을 수 있습니다.
