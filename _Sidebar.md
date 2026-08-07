@@ -190,8 +190,8 @@
   - [Amiga 600](amiga-600) 🚧
   - [Amiga 1200](amiga-1200) 🚧
   - [Amstrad CPC](amstrad-cpc) 🚧
-  - [Apple II](apple-2) 🚧
-  - [Apple IIgs](apple-2gs) 🚧
+  - [Apple II](apple-2)
+  - [Apple IIgs](apple-2gs)
   - [Atari 800](atari-800) 🚧
   - [Atari ST](computers-atari-st) 🚧
   - [BBC Micro](computers-bbc-micro) 🚧
@@ -201,7 +201,7 @@
   - [Elektronika BK](elektronika-bk) 🚧
   - [MSX 1](msx-1) 🚧
   - [MSX 2](msx-2) 🚧
-  - [MSX Turbo-R](msx-turbo-r) 🚧
+  - [MSX Turbo-R](msx-turbo-r)
   - [Oric Atmos](oric-atmos) 🚧
   - [PC-88](pc-88) 🚧
   - [PC-98](pc-98) 🚧
