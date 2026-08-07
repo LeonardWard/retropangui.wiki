@@ -32,7 +32,7 @@ Buildroot 기반의 경량 레트로 게이밍 OS로, 다음을 기본 포함합
 
 [에뮬레이터](emulators) 섹션에서 전체 목록을 확인하세요.
 
-**콘솔**: 패미컴(NES) · 패미컴 디스크 시스템(FDS) · 슈퍼 패미컴(SNES) · 메가드라이브/제네시스 · 세가 32X · 세가 CD/메가-CD · 플레이스테이션 1 · 닌텐도 64 · 세가 새턴 · PSP · 네오지오 · 네오지오 CD
+**콘솔**: 패미컴(NES) · 패미컴 디스크 시스템(FDS) · 슈퍼 패미컴(SNES) · 메가드라이브/제네시스 · 세가 32X · 세가 CD/메가-CD · 플레이스테이션 1 · [PSP](consoles-playstation-portable) · 닌텐도 64 · 세가 새턴 · 네오지오 · 네오지오 CD
 
 **컴퓨터**: [MSX1](msx-1) · [MSX2](msx-2) · [MSX turboR](msx-turbo-r) · PC-8801 · PC-9801 · DOS · [Apple II](apple-2) · [Apple IIGS](apple-2gs) · ScummVM
 

@@ -247,6 +247,7 @@
   - [PC-FX](pc-fx) 🚧
   - [플레이스테이션 1](consoles-playstation-1)
   - [플레이스테이션 2](consoles-playstation-2) 🚧
+  - [플레이스테이션 포터블 (PSP)](consoles-playstation-portable)
   - [Satellaview](satellaview) 🚧
   - [새턴](saturn)
   - [SG-1000](sg-1000) 🚧
