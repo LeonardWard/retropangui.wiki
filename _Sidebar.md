@@ -39,9 +39,9 @@
     - [Libretro 안내](libretro) 🚧
   - [오버레이](overlays) 🚧
   - [초기화](reset-to-factory)
-  - [레트로 어치브먼트](retroachievements) 🚧
+  - [레트로 어치브먼트](retroachievements)
   - [AI 게임 내 번역](ai-translation) 🚧
-  - [화면 보호기](screensavers) 🚧
+  - [화면 보호기](screensavers)
   - [검색 기능](search) 🚧
   - [업데이트 관리자 (OTA)](update-manager)
   - [저장장치 관리](storage-management)
@@ -131,7 +131,7 @@
     - [TIC-80](guides-tic-80) 🚧
     - [TRS-80 CoCo](guides-trs80) 🚧
     - [ZX Spectrum](guides-zx-spectrum) 🚧
-  - [Moonlight](moonlight) 🚧
+  - [Moonlight](moonlight)
 - [네트워크](network)
   - [블루투스](bluetooth)
   - [IP](ip)

@@ -16,9 +16,9 @@ RetroPangUI의 부가 기능들입니다.
 - [라이트건](lightgun) 🚧
 - [넷플레이](netplay) 🚧
 - [오버레이](overlays) 🚧
-- [레트로 어치브먼트](retroachievements) 🚧
+- [레트로 어치브먼트](retroachievements)
 - [AI 게임 내 번역](ai-translation) 🚧
-- [화면 보호기](screensavers) 🚧
+- [화면 보호기](screensavers)
 - [검색 기능](search) 🚧
 - [비디오 스냅](video-snap) 🚧
 - [가상 시스템](virtual-systems) 🚧
