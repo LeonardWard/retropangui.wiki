@@ -126,7 +126,6 @@
     - [TIC-80](guides-tic-80) 🚧
     - [TRS-80 CoCo](guides-trs80) 🚧
     - [ZX Spectrum](guides-zx-spectrum) 🚧
-  - [Moonlight](moonlight)
 - [네트워크](network)
   - [블루투스](bluetooth)
   - [IP](ip)
