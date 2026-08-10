@@ -48,7 +48,7 @@ RetroPangUI의 시스템 설정은 `retropangui.conf` 파일에 저장됩니다.
 |------|------|--------|
 | `emulationstation.ThemeSet` | UI 테마 | `retropangui-slate` |
 | `emulationstation.TransitionStyle` | 화면 전환 효과(`instant`/`fade`/`slide`) | `instant` |
-| `emulationstation.ButtonLayout` | A/B 버튼 교체 여부(`nintendo`=교체, `xbox`=교체 안 함 - `sony`도 코드상 동일). ES 메뉴에선 CONTROLLER SETTINGS → SWAP BUTTONS A/B 토글로 노출 | `nintendo` |
+| `emulationstation.ButtonLayout` | A/B 버튼 교체 여부(`nintendo`=교체, `xbox`=교체 안 함). ES 메뉴에선 CONTROLLER SETTINGS → SWAP BUTTONS A/B 토글로 노출 | `nintendo` |
 | `emulationstation.ScreenSaverTime` | 스크린세이버 대기 시간(초, 0=비활성) | `300` |
 | `emulationstation.ScreenSaverBehavior` | 스크린세이버 동작(`dim`/`black`/`slideshow`/`video`) | `dim` |
 | `emulationstation.GamelistViewStyle` | 게임 목록 뷰 스타일(`automatic`/`basic`/`detailed`/`video`/`grid`) | `detailed` |
