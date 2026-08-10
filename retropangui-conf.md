@@ -72,17 +72,9 @@ RetroPangUI의 시스템 설정은 `retropangui.conf` 파일에 저장됩니다.
 | `global.savestate_auto_load` | 게임 시작 시 자동 불러오기 | `false` |
 | `global.menu_driver` | RetroArch 메뉴 드라이버(`ozone`/`rgui`) | `ozone` |
 
-## 시스템별 코어 선택
+## 코어(에뮬레이터) 선택
 
-시스템마다 `system.<시스템명>.core=<코어 디렉토리명>` 형식으로 지정합니다(값은 `/usr/lib/libretro/` 하위 디렉토리명과 일치해야 함). 예:
-
-| 항목 | 기본값 |
-|------|--------|
-| `system.nes.core` | `lr-nestopia` |
-| `system.snes.core` | `lr-snes9x` |
-| `system.psx.core` | `lr-pcsx-rearmed` |
-| `system.pc.core` | `lr-dosbox-pure` |
-| `system.scummvm.core` | `lr-scummvm` |
+`system.<시스템명>.core` 같은 conf 키는 없습니다 - 코어 선택은 이 파일이 아니라 **게임별로 ES에서** 합니다. 게임 목록에서 **X** → 게임 정보 화면의 **EMULATOR** 항목에서, 그 시스템이 지원하는 코어 중 하나를 고르거나 **SYSTEM DEFAULT**(시스템별 우선순위 1위 코어)를 선택합니다.
 
 ---
 
