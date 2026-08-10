@@ -31,7 +31,6 @@ RetroPangUI의 시스템 설정은 `retropangui.conf` 파일에 저장됩니다.
 | `system.ssh` | SSH 원격 접속 | `true` |
 | `system.samba` | Samba 파일 공유 | `true` |
 | `system.wifi.enabled` | WiFi 사용 (SSID/비밀번호는 ES WiFi 메뉴에서 별도 설정) | `true` |
-| `system.remote_streaming` | 원격 화면 스트리밍(Sunshine/Moonlight) | `false` |
 
 ## 오디오
 
