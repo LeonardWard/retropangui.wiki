@@ -37,7 +37,7 @@
     - [Dolphin 안내](dolphin) 🚧
     - [Libretro 안내](libretro) 🚧
   - [오버레이](overlays) 🚧
-  - [초기화](reset-to-factory)
+  - [공장 초기화](reset-to-factory)
   - [레트로 어치브먼트](retroachievements)
   - [AI 게임 내 번역](ai-translation) 🚧
   - [화면 보호기](screensavers)

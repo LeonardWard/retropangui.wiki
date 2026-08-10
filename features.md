@@ -16,7 +16,7 @@ RetroPangUI의 부가 기능들입니다.
 
 ---
 
-### 🔄 [초기화](reset-to-factory)
+### 🔄 [공장 초기화](reset-to-factory)
 
 > RetroPangUI 설정을 초기 상태로 되돌리는 방법.
 
