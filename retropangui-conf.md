@@ -36,11 +36,11 @@ RetroPangUI의 시스템 설정은 `retropangui.conf` 파일에 저장됩니다.
 
 | 항목 | 설명 | 기본값 |
 |------|------|--------|
-| `emulationstation.AudioCard` | 오디오 출력 디바이스(ALSA) | `default` |
 | `global.audio_enable` | 오디오 출력 | `true` |
 | `global.audio_latency` | 오디오 레이턴시(ms, 낮을수록 반응 빠르나 끊김 위험) | `32` |
 | `system.volume` | 볼륨(0-100) | `80` |
-| `emulationstation.AudioDevice` | ES 볼륨 컨트롤 ALSA mixer element | `Master` |
+
+오디오 출력 장치 선택은 ES **SOUND SETTINGS → AUDIO CARD** 메뉴에서 PulseAudio sink 목록을 직접 조회해서 처리하므로(선택 즉시 `pactl set-default-sink`), 이 conf 파일에 별도로 저장되는 항목이 없습니다.
 
 ## EmulationStation
 
