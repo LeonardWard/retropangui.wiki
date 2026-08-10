@@ -3,7 +3,7 @@
 ---
 
 **[📋 소개](presentation)**
-- [누구인가](who-are-we)
+- [우리는 누구인가](who-are)
 - [기여하기](contribute)
 - [라이선스](license)
 - [유용한 링크](useful-links)
