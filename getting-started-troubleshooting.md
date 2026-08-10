@@ -28,3 +28,10 @@
 
 - [컨트롤러 테스트](test-configuration)로 입력이 들어오는지 먼저 확인
 - 블루투스 패드는 [블루투스](bluetooth) 페어링부터 확인
+
+## 재설치하려면?
+
+별도의 "재설치" 절차는 없습니다 - [준비 및 설치](preparation-and-installation) 과정대로 SD카드에 이미지를 다시 플래싱하면 됩니다.
+
+- 설정만 초기 상태로 되돌리고 싶다면 재설치 대신 [공장 초기화](reset-to-factory)를 먼저 시도해보세요.
+- 재설치 전 ROM, 세이브, BIOS 등 Share 파티션의 데이터는 [백업](backups)해두세요.
