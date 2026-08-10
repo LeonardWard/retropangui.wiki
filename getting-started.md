@@ -62,5 +62,5 @@ ROM을 추가한 후 ES에서 **Start → 게임 목록 업데이트**를 실행
 
 - [EmulationStation 사용법](emulationstation)
 - [설정 파일](retropangui-conf)
-- [특수 명령어 (핫키)](special-commands)
+- [사용 키](keys)
 - [업데이트](update)
