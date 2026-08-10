@@ -16,7 +16,6 @@
   - [EmulationStation 사용법](emulationstation)
   - [설정 파일](retropangui-conf)
   - [업데이트](update)
-  - [재설치](reinstallation)
   - [문제 해결](getting-started-troubleshooting)
   - [특수 명령어](special-commands)
     - [게임 중](in-game)
