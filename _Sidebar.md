@@ -28,7 +28,6 @@
   - [부팅 영상](boot-videos)
   - [내장 스크래퍼](internal-scraper) 🚧
   - [Kodi 미디어 센터](kodi)
-    - [리모컨 사용](remote-control) 🚧
   - [라이트건](lightgun)
     - [캘리브레이션](calibration) 🚧
     - [게임 호환성 목록](games-compatibility) 🚧

@@ -20,8 +20,3 @@ ES 메인 메뉴(Start 버튼)에서 Kodi 실행 항목을 선택하면 ES가 �
 
 Kodi 자체의 **파일 관리자** 메뉴에서 원하는 폴더(네트워크 공유, USB 저장장치 등)를 소스로 추가해서 사용합니다. Kodi 설정 파일은 `/retropangui/share/system/kodi/`에 저장되어 재부팅해도 유지됩니다.
 
----
-
-## 더 알아보기
-
-- [리모컨 사용](remote-control)
