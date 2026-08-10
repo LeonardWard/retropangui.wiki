@@ -155,11 +155,6 @@
   - [스크랩 관리](scrap-management) 🚧
   - [이미지 쓰기 (플래싱)](write-image)
 - [비디오](video)
-  - [CRT](crt) 🚧
-  - [디스플레이 설정](display-configuration)
-  - [HDMI](hdmi)
-  - [LCD](lcd) 🚧
-  - [TFT](tft) 🚧
 
 ---
 
