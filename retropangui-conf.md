@@ -10,8 +10,6 @@ RetroPangUI의 시스템 설정은 `retropangui.conf` 파일에 저장됩니다.
 /retropangui/share/system/retropangui.conf
 ```
 
-Share 파티션(exFAT)에 있으므로 재부팅해도 유지되고, PC에서 SD카드를 연결해 직접 편집할 수도 있습니다.
-
 ---
 
 ## 시스템
