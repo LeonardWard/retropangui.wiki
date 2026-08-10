@@ -17,7 +17,6 @@
   - [설정 파일](retropangui-conf)
   - [업데이트](update)
   - [문제 해결](getting-started-troubleshooting)
-  - [사용 키](keys)
 - [파일 관리](file-management)
 - [용어집](glossary)
 - [기능](features)
