@@ -10,6 +10,12 @@ RetroPangUI의 부가 기능들입니다.
 
 ---
 
+### 🔊 [오디오](audio)
+
+> 출력 장치 선택, 볼륨 조절.
+
+---
+
 ### 🎬 [Kodi 미디어 센터](kodi)
 
 > EmulationStation과 별도로 내장된 Kodi(21.3 Omega) 미디어 센터.

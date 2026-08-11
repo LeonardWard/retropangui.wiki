@@ -1,21 +1,16 @@
 # 오디오
 
-기본적인 볼륨 조절은 ES 메인 메뉴의 **사운드 설정**에서 할 수 있습니다([EmulationStation 사용법](emulationstation) 참고).
+---
+
+## 출력 장치 / 볼륨 조절
+
+**Start → SOUND SETTINGS**
+
+- **AUDIO CARD**: 현재 연결된 PulseAudio 출력 장치(sink) 목록에서 선택 — 선택 즉시 적용됩니다.
+- 배경음악, 효과음 볼륨도 이 메뉴에서 조절합니다.
 
 ---
 
-### 🔊 [아날로그 오디오 출력](analog-audio) 🚧
+## 설정 파일 키
 
-> 3.5mm 잭 등 아날로그 오디오 출력으로 전환하는 방법.
-
----
-
-### 🎧 [HifiBerry 오디오](hifiberry) 🚧
-
-> HifiBerry 사운드카드 HAT을 연결해 쓰는 방법.
-
----
-
-### 🔘 [GPIO 볼륨 컨트롤](gpio-volume) 🚧
-
-> GPIO에 연결한 물리 볼륨 노브/버튼으로 음량을 조절하는 방법.
+`global.audio_enable`, `global.audio_latency`, `system.volume` 등은 [설정 파일](retropangui-conf#오디오)에 정리돼 있습니다.

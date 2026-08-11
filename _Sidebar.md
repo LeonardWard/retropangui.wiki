@@ -20,6 +20,7 @@
 - [파일 관리](file-management)
 - [기능](features)
   - [BIOS 관리자](bios-manager)
+  - [오디오](audio)
   - [부팅 영상](boot-videos)
   - [내장 스크래퍼](internal-scraper) 🚧
   - [Kodi 미디어 센터](kodi)
@@ -41,10 +42,6 @@
 ---
 
 **[📚 튜토리얼](tutorials)**
-- [오디오](audio)
-  - [아날로그 오디오 출력](analog-audio) 🚧
-  - [HifiBerry 오디오](hifiberry) 🚧
-  - [GPIO 볼륨 컨트롤](gpio-volume) 🚧
 - [컨트롤러](tutorials-controllers)
   - [버튼 커스텀 설정](custom-buttons)
     - [에뮬레이터별 커스텀 설정](per-emulator-config) 🚧
