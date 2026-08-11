@@ -93,9 +93,6 @@ RetroPangUI의 시스템 설정은 `retropangui.conf` 파일에 저장됩니다.
 
 ---
 
-## 설정 변경 방법
-
-EmulationStation 메뉴에서 대부분의 설정을 변경할 수 있습니다.
-(**Start** 버튼 → 각 설정 메뉴)
+## 설정 변경 적용
 
 파일을 직접 편집했다면 재부팅하거나 `apply_retropangui_conf.sh`를 실행해야 반영됩니다.
