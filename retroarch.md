@@ -1,7 +1,5 @@
 # RetroArch
 
-RetroArch의 고급 설정을 안내합니다.
-
 ---
 
 ## RetroArch 메뉴 진입
