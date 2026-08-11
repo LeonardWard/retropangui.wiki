@@ -25,10 +25,7 @@
   - [내장 스크래퍼](internal-scraper) 🚧
   - [Kodi 미디어 센터](kodi)
   - [라이트건](lightgun) 🚧
-  - [넷플레이](netplay)
-    - [설정](configuration) 🚧
-    - [Dolphin 안내](dolphin) 🚧
-    - [Libretro 안내](libretro) 🚧
+  - [넷플레이](netplay) 🚧
   - [오버레이](overlays) 🚧
   - [공장 초기화](reset-to-factory)
   - [레트로 어치브먼트](retroachievements)

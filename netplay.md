@@ -1,5 +1,8 @@
 # 넷플레이
 
-- [설정](configuration) 🚧
-- [Dolphin 안내](dolphin) 🚧
-- [Libretro 안내](libretro) 🚧
+> 🚧 이 페이지는 아직 작성되지 않았습니다.
+
+준비 예정 항목:
+- 설정
+- Dolphin 안내
+- Libretro 안내
