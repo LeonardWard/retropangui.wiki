@@ -35,4 +35,4 @@ DOSBox Pure 코어를 사용해 DOS 게임을 실행합니다.
 
 ## 튜토리얼
 
-- [DOSBox로 DOS 게임 실행](dosbox)
+- [DOS](guides-dos)

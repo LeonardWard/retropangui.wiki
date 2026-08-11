@@ -88,8 +88,6 @@
     - [BBC 마이크로](guides-bbc-micro) 🚧
     - [Daphne](guides-daphne) 🚧
     - [DOS](guides-dos)
-      - [DOSBox로 DOS 게임 실행](dosbox)
-      - [DOSBox에서 마우스 사용](mouse)
     - [Dragon 32/64](guides-dragon32) 🚧
     - [드림캐스트](guides-dreamcast) 🚧
     - [패미컴 디스크 시스템](guides-fds)
