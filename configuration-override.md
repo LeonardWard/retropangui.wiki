@@ -59,8 +59,8 @@ roms/snes/Super Mario World.zip.retroarch.cfg → video_smooth = "false"
 
 ## RA 자체 오버라이드 기능
 
-RetroArch의 "빠른 메뉴 → 오버라이드 저장"은 기본적으로 꺼져 있습니다(`auto_overrides_enable = "false"`). 켜려면 `retropangui.conf`에 `global.auto_overrides_enable = true`를 추가하세요.
+RetroArch의 "빠른 메뉴 → 오버라이드 저장"은 기본적으로 꺼져 있습니다. 켜려면 `retropangui.conf`에 `global.auto_overrides_enable = true`를 추가하세요.
 
 **켜면**:
 - 저장 위치는 코어 자체 이름(`Snes9x` 등) 기준 폴더 - `.retroarch.cfg`와는 다른 파일입니다.
-- 위 `.retroarch.cfg` 체인 전체보다 항상 나중에 적용되어 최종적으로 이깁니다.
+- RPUI 기본 규칙(`.retroarch.cfg`)보다 항상 최종 적용됩니다.
