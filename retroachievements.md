@@ -1,4 +1,4 @@
-# 레트로 어치브먼트
+# RetroAchievements
 
 RetroArch에 내장된 RetroAchievements(업적) 기능을 사용할 수 있습니다. [retroachievements.org](https://retroachievements.org) 계정이 필요합니다.
 

@@ -28,7 +28,7 @@
   - [넷플레이](netplay) 🚧
   - [오버레이](overlays) 🚧
   - [공장 초기화](reset-to-factory)
-  - [레트로 어치브먼트](retroachievements)
+  - [RetroAchievements](retroachievements)
   - [RetroArch](retroarch)
   - [AI 게임 내 번역](ai-translation) 🚧
   - [화면 보호기](screensavers)

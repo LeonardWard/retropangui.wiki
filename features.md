@@ -64,7 +64,7 @@ RetroPangUI의 부가 기능들입니다.
 
 ---
 
-### 🏆 [레트로 어치브먼트](retroachievements)
+### 🏆 [RetroAchievements](retroachievements)
 
 > RetroArch에 내장된 RetroAchievements(업적) 기능. retroachievements.org 계정 필요.
 
