@@ -35,7 +35,7 @@ PS1 게임은 BIOS 파일이 **반드시 필요**합니다.
 └── scph1001.bin  (또는 scph5500.bin)
 ```
 
-→ [BIOS 파일 준비](bios) 참고
+→ [플레이스테이션 1](guides-playstation-1) 참고
 
 ---
 
@@ -52,6 +52,4 @@ PS1 게임은 BIOS 파일이 **반드시 필요**합니다.
 
 ## 튜토리얼
 
-- [BIOS 파일 준비](bios)
-- [멀티디스크 관리](multidisc-m3u)
-- [아날로그 모드 활성화](analog-mode)
+- [플레이스테이션 1](guides-playstation-1)
