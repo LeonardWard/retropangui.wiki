@@ -24,10 +24,7 @@
   - [부팅 영상](boot-videos)
   - [내장 스크래퍼](internal-scraper) 🚧
   - [Kodi 미디어 센터](kodi)
-  - [라이트건](lightgun)
-    - [캘리브레이션](calibration) 🚧
-    - [게임 호환성 목록](games-compatibility) 🚧
-    - [고급 사용자용](for-advanced-users) 🚧
+  - [라이트건](lightgun) 🚧
   - [넷플레이](netplay)
     - [설정](configuration) 🚧
     - [Dolphin 안내](dolphin) 🚧
