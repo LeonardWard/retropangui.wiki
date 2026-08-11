@@ -25,3 +25,4 @@ RetroPangUI의 gamepad-daemon이 P1~P4 슬롯에 자동 할당합니다.
 - [컨트롤러 테스트](test-configuration) — 입력 확인 방법
 - [GPIO](gpio) — GPIO 기반 컨트롤러 (미구현)
 - [USB 인코더](usb-encoders) — USB 인코더 설정 (미구현)
+- [라이트건](lightgun) — 라이트건 주변기기 지원 (미구현)

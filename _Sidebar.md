@@ -19,25 +19,24 @@
   - [문제 해결](getting-started-troubleshooting)
 - [파일 관리](file-management)
 - [기능](features)
-  - [BIOS 관리자](bios-manager)
-  - [오디오](audio)
   - [화면 보호기](screensavers)
   - [부팅 영상](boot-videos)
+  - [오버레이](overlays) 🚧
+  - [오디오](audio)
+  - [넷플레이](netplay) 🚧
+  - [웹 매니저](webmanager) 🚧
+  - [Kodi 미디어 센터](kodi)
+  - [RetroArch](retroarch)
+  - [RetroAchievements](retroachievements)
+  - [AI 게임 내 번역](ai-translation) 🚧
+  - [BIOS 관리자](bios-manager)
   - [내장 스크래퍼](internal-scraper)
   - [비디오 스냅](video-snap)
+  - [검색 기능](search) 🚧
+  - [가상 시스템](virtual-systems) 🚧
   - [저장장치 관리](storage-management)
   - [업데이트 관리자 (OTA)](update-manager)
   - [공장 초기화](reset-to-factory)
-  - [Kodi 미디어 센터](kodi)
-  - [RetroAchievements](retroachievements)
-  - [RetroArch](retroarch)
-  - [검색 기능](search) 🚧
-  - [가상 시스템](virtual-systems) 🚧
-  - [라이트건](lightgun) 🚧
-  - [넷플레이](netplay) 🚧
-  - [오버레이](overlays) 🚧
-  - [AI 게임 내 번역](ai-translation) 🚧
-  - [웹 매니저](webmanager) 🚧
 
 ---
 
@@ -55,6 +54,7 @@
     - [PS3 컨트롤러 드라이버](ps3-driver) 🚧
     - [XArcade 사용](xarcade) 🚧
   - [블루투스](bluetooth)
+  - [라이트건](lightgun) 🚧
   - [GPIO](gpio)
     - [GPIO 컨트롤러](gpio-controllers) 🚧
     - [GPIO 버튼으로 에뮬 종료](gpio-close-emulator) 🚧
