@@ -18,7 +18,6 @@
   - [업데이트](update)
   - [문제 해결](getting-started-troubleshooting)
 - [파일 관리](file-management)
-- [용어집](glossary)
 - [기능](features)
   - [BIOS 관리자](bios-manager)
   - [부팅 영상](boot-videos)
@@ -261,3 +260,7 @@
   - [WiFi 동글](wifi-dongles) 🚧
 - [에뮬레이터 호환성](emulators-compatibility)
 - [Odroid C5](odroid)
+
+---
+
+**[📖 용어집](glossary)**
