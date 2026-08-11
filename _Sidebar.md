@@ -10,7 +10,7 @@
 
 ---
 
-**[📔 기본 사용법](basic-usage)**
+**[📔 기초 사용법](basic-usage)**
 - [준비 및 설치](preparation-and-installation)
 - [시작하기](getting-started)
   - [EmulationStation 사용법](emulationstation)

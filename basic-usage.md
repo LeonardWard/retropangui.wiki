@@ -1,4 +1,4 @@
-# 기본 사용법
+# 기초 사용법
 
 RetroPangUI를 처음 쓸 때 필요한 내용들입니다.
 
@@ -19,12 +19,6 @@ RetroPangUI를 처음 쓸 때 필요한 내용들입니다.
 ### 📁 [파일 관리](file-management)
 
 > ROM · BIOS · 세이브 파일을 Share 파티션(`/retropangui/share/`)으로 전송하는 방법.
-
----
-
-### 📖 [용어집](glossary)
-
-> ROM · BIOS · 코어 등 문서에서 자주 나오는 용어 정리.
 
 ---
 
