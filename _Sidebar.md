@@ -155,7 +155,6 @@
 **[🔨 고급 사용법](advanced-usage)**
 - [아케이드 설정](advanced-usage-arcade)
 - [설정 오버라이드](configuration-override)
-  - [RetroArch 오버라이드](retroarch-overrides)
 - [테마 만들기](create-theme) 🚧
 - [팬 컨트롤러](fan-controller) 🚧
 - [수동 업데이트 (OTA)](manual-update)

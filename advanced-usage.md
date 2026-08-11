@@ -10,7 +10,7 @@
 
 ### ⚙️ [설정 오버라이드](configuration-override)
 
-> [RetroArch 오버라이드](retroarch-overrides)로 게임별/폴더별 설정을 따로 적용하는 방법.
+> 게임별/폴더별로 RetroArch 설정을 따로 적용하는 방법.
 
 ---
 
