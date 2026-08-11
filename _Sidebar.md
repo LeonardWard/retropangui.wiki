@@ -54,6 +54,7 @@
     - [스마트폰으로 플레이](smartphone) 🚧
     - [PS3 컨트롤러 드라이버](ps3-driver) 🚧
     - [XArcade 사용](xarcade) 🚧
+  - [블루투스](bluetooth)
   - [GPIO](gpio)
     - [GPIO 컨트롤러](gpio-controllers) 🚧
     - [GPIO 버튼으로 에뮬 종료](gpio-close-emulator) 🚧
@@ -108,7 +109,6 @@
     - [TRS-80 CoCo](guides-trs80) 🚧
     - [ZX Spectrum](guides-zx-spectrum) 🚧
 - [네트워크](network)
-  - [블루투스](bluetooth)
   - [IP](ip)
     - [IP 주소 찾기](discover-ip)
     - [고정 IP 설정](static-ip)
