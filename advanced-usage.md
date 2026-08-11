@@ -14,12 +14,6 @@
 
 ---
 
-### 🎮 [RetroArch](retroarch)
-
-> RetroArch의 고급 설정 안내.
-
----
-
 ### 🎨 [테마 만들기](create-theme) 🚧
 
 > EmulationStation 테마를 직접 제작하는 방법.

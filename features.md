@@ -70,6 +70,12 @@ RetroPangUI의 부가 기능들입니다.
 
 ---
 
+### 🎮 [RetroArch](retroarch)
+
+> RetroArch 메뉴 진입, 설정 경로, 오버라이드 등 고급 설정 안내.
+
+---
+
 ### 🌍 [AI 게임 내 번역](ai-translation) 🚧
 
 > AI를 이용해 게임 텍스트를 실시간으로 번역하는 기능.

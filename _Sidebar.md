@@ -35,6 +35,7 @@
   - [오버레이](overlays) 🚧
   - [공장 초기화](reset-to-factory)
   - [레트로 어치브먼트](retroachievements)
+  - [RetroArch](retroarch)
   - [AI 게임 내 번역](ai-translation) 🚧
   - [화면 보호기](screensavers)
   - [검색 기능](search) 🚧
@@ -158,7 +159,6 @@
 - [테마 만들기](create-theme) 🚧
 - [팬 컨트롤러](fan-controller) 🚧
 - [패드-키보드](pad-to-keyboard) 🚧
-- [RetroArch](retroarch)
 - [ES 이벤트 스크립트](es-events) 🚧
 - [시스템 표시 설정](systems-display) 🚧
 
