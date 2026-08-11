@@ -14,12 +14,6 @@
 
 ---
 
-### ⬆️ [수동 업데이트 (OTA)](manual-update)
-
-> 네트워크 서버 없이 USB로 직접 업데이트하는 방법.
-
----
-
 ### 🎮 [RetroArch](retroarch)
 
 > RetroArch의 고급 설정 안내.

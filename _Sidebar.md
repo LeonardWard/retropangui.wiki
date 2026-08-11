@@ -157,7 +157,6 @@
 - [설정 오버라이드](configuration-override)
 - [테마 만들기](create-theme) 🚧
 - [팬 컨트롤러](fan-controller) 🚧
-- [수동 업데이트 (OTA)](manual-update)
 - [패드-키보드](pad-to-keyboard) 🚧
 - [RetroArch](retroarch)
 - [ES 이벤트 스크립트](es-events) 🚧
