@@ -29,4 +29,3 @@ ScummVM 코어를 사용해 클래식 어드벤처 게임을 실행합니다.
 ## 튜토리얼
 
 - [ScummVM 게임 실행 가이드](guides-scummvm)
-- [FAQ](faq)

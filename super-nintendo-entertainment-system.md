@@ -39,4 +39,4 @@ Snes9x 코어를 사용해 슈퍼 패미컴(SNES) 게임을 실행합니다.
 
 ## 튜토리얼
 
-- [3~4인 플레이](multiplayer)
+- [슈퍼 패미컴](super-nintendo)

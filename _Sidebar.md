@@ -101,9 +101,7 @@
     - [플레이스테이션 1](guides-playstation-1)
     - [플레이스테이션 2](guides-playstation-2) 🚧
     - [ScummVM](guides-scummvm)
-      - [FAQ](faq)
     - [슈퍼 패미컴](super-nintendo)
-      - [3~4인 플레이](multiplayer) 🚧
     - [Thomson MO/TO](guides-thomson) 🚧
     - [TI-99/4A](guides-ti-99) 🚧
     - [TIC-80](guides-tic-80) 🚧
