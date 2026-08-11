@@ -4,12 +4,7 @@
 
 > RetroArch 자체의 "빠른 메뉴 → 오버라이드 저장" 기능이 아니라, **ROM 폴더 안에 숨김 설정 파일을 직접 만들어두는 방식**입니다. 게임을 실행할 때마다 런처(`rpui-launcher`)가 이 파일들을 자동으로 찾아 적용합니다.
 
-> 이 문서는 "그 코어가 어떻게 동작할지"(설정값)만 다룹니다. "어떤 코어(에뮬레이터)를 쓸지" 자체는 완전히 별개 주제로 [retropangui-conf](retropangui-conf#코어에뮬레이터-선택)에 정리돼 있습니다. 게임 하나를 실행할 때 전체 흐름은 이렇습니다:
->
-> ```
-> 1단계 - 어떤 코어를 쓸지 (retropangui-conf 문서 참고)
-> 2단계 - 그 코어가 어떤 설정으로 동작할지 (이 문서)
-> ```
+> 어떤 코어(에뮬레이터)를 쓸지는 여기가 아니라 [retropangui-conf](retropangui-conf#코어에뮬레이터-선택)에서 다룹니다.
 
 ---
 
@@ -34,9 +29,9 @@
 ```
 ① /etc/retroarch.cfg (기본값, 읽기 전용)
         ↓
-② 시스템 자동 설정 (해상도·세이브 경로 등, 매 실행마다 자동 계산 - 사용자가 만드는 파일 아님)
+② 시스템 자동 설정 (해상도·세이브 경로 등, 자동 계산)
         ↓
-③ 컨트롤러 핫키 자동 설정 (연결된 패드에 맞춰 자동 계산 - 마찬가지로 자동)
+③ 컨트롤러 핫키 자동 설정 (연결된 패드에 맞춰 자동 계산)
         ↓
 ④ retropangui.conf의 global.* 값 (SYSTEM SETTINGS에서 바꾸는 값들)
         ↓
@@ -62,12 +57,10 @@ roms/snes/Super Mario World.zip.retroarch.cfg → video_smooth = "false"
 
 ---
 
-## RetroArch 자체 오버라이드를 쓰고 싶다면
+## RA 자체 오버라이드 기능
 
-RetroArch에는 원래 "빠른 메뉴 → 오버라이드 저장"이라는 자체 기능이 있습니다. 이 프로젝트는 위에서 설명한 방식(`.retroarch.cfg` 체인)을 기본으로 쓰기 때문에 **이 기능은 기본적으로 꺼져 있습니다**(`auto_overrides_enable = "false"`).
+RetroArch의 "빠른 메뉴 → 오버라이드 저장"은 기본적으로 꺼져 있습니다(`auto_overrides_enable = "false"`). 켜려면 `retropangui.conf`에 `global.auto_overrides_enable = true`를 추가하세요.
 
-켜고 싶다면 `retropangui.conf`의 `global.auto_overrides_enable`을 `true`로 설정하세요. 단, 켜면 아래 사항에 주의하세요:
-
-- 저장 위치는 코어가 자체 보고하는 이름(예: `Snes9x`, `PCSX-ReARMed`) 기준 폴더입니다 - 위에서 설명한 `.retroarch.cfg`와는 완전히 다른 파일입니다.
-- **RA 자체 오버라이드가 저장되어 있으면, 위의 `.retroarch.cfg` 체인 전체보다 항상 나중에 적용되어 최종적으로 이깁니다.** ROM 폴더에 `.retroarch.cfg`를 만들어도 반영 안 되는 것처럼 보인다면 이게 원인일 수 있습니다.
-- 정확한 저장 경로는 RetroArch 설정의 `rgui_config_directory` 값에 따라 달라지므로, 켜서 쓰려면 이 값을 원하는 경로로 직접 지정해두는 걸 권장합니다.
+**켜면**:
+- 저장 위치는 코어 자체 이름(`Snes9x` 등) 기준 폴더 - `.retroarch.cfg`와는 다른 파일입니다.
+- 위 `.retroarch.cfg` 체인 전체보다 항상 나중에 적용되어 최종적으로 이깁니다.
