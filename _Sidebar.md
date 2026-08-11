@@ -21,22 +21,22 @@
 - [기능](features)
   - [BIOS 관리자](bios-manager)
   - [오디오](audio)
+  - [화면 보호기](screensavers)
   - [부팅 영상](boot-videos)
-  - [내장 스크래퍼](internal-scraper) 🚧
+  - [내장 스크래퍼](internal-scraper)
+  - [비디오 스냅](video-snap)
+  - [저장장치 관리](storage-management)
+  - [업데이트 관리자 (OTA)](update-manager)
+  - [공장 초기화](reset-to-factory)
   - [Kodi 미디어 센터](kodi)
+  - [RetroAchievements](retroachievements)
+  - [RetroArch](retroarch)
+  - [검색 기능](search) 🚧
+  - [가상 시스템](virtual-systems) 🚧
   - [라이트건](lightgun) 🚧
   - [넷플레이](netplay) 🚧
   - [오버레이](overlays) 🚧
-  - [공장 초기화](reset-to-factory)
-  - [RetroAchievements](retroachievements)
-  - [RetroArch](retroarch)
   - [AI 게임 내 번역](ai-translation) 🚧
-  - [화면 보호기](screensavers)
-  - [검색 기능](search) 🚧
-  - [업데이트 관리자 (OTA)](update-manager)
-  - [저장장치 관리](storage-management)
-  - [비디오 스냅](video-snap) 🚧
-  - [가상 시스템](virtual-systems) 🚧
   - [웹 매니저](webmanager) 🚧
 
 ---

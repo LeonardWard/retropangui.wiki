@@ -16,27 +16,9 @@ RetroPangUI의 부가 기능들입니다.
 
 ---
 
-### 🎬 [Kodi 미디어 센터](kodi)
+### 🌙 [화면 보호기](screensavers)
 
-> EmulationStation과 별도로 내장된 Kodi(21.3 Omega) 미디어 센터.
-
----
-
-### 🔄 [공장 초기화](reset-to-factory)
-
-> RetroPangUI 설정을 초기 상태로 되돌리는 방법.
-
----
-
-### ⬆️ [업데이트 관리자 (OTA)](update-manager)
-
-> 네트워크(또는 USB)를 통해 시스템을 업데이트하는 기능.
-
----
-
-### 💾 [저장장치 관리](storage-management)
-
-> 내장 eMMC 외에 USB 드라이브·외장 SD카드를 share 파티션으로 감지·선택·전환(storage-mgr 데몬이 담당, ES는 UI만 표시).
+> 일정 시간 조작이 없으면 실행되는 화면 보호기 설정.
 
 ---
 
@@ -49,6 +31,60 @@ RetroPangUI의 부가 기능들입니다.
 ### 🔍 [내장 스크래퍼](internal-scraper)
 
 > 게임 박스아트·설명 등 메타데이터를 자동으로 긁어오는 기능.
+
+---
+
+### 📹 [비디오 스냅](video-snap)
+
+> 게임 목록에서 미리보기 영상을 보여주는 기능.
+
+---
+
+### 💾 [저장장치 관리](storage-management)
+
+> 내장 eMMC 외에 USB 드라이브·외장 SD카드를 share 파티션으로 감지·선택·전환(storage-mgr 데몬이 담당, ES는 UI만 표시).
+
+---
+
+### ⬆️ [업데이트 관리자 (OTA)](update-manager)
+
+> 네트워크(또는 USB)를 통해 시스템을 업데이트하는 기능.
+
+---
+
+### 🔄 [공장 초기화](reset-to-factory)
+
+> RetroPangUI 설정을 초기 상태로 되돌리는 방법.
+
+---
+
+### 🎬 [Kodi 미디어 센터](kodi)
+
+> EmulationStation과 별도로 내장된 Kodi(21.3 Omega) 미디어 센터.
+
+---
+
+### 🏆 [RetroAchievements](retroachievements)
+
+> RetroArch에 내장된 RetroAchievements(업적) 기능. retroachievements.org 계정 필요.
+
+---
+
+### 🎮 [RetroArch](retroarch)
+
+> RetroArch 메뉴 진입, 설정 경로, 오버라이드 등 고급 설정 안내.
+
+---
+
+### 🔎 [검색 기능](search) 🚧
+
+> 게임 목록에서 이름으로 검색하는 기능.
+
+---
+
+### 🧪 [가상 시스템](virtual-systems) 🚧
+
+> 실제 하드웨어가 없는 가상의 시스템 카테고리를 구성하는 기능.
 
 ---
 
@@ -70,45 +106,9 @@ RetroPangUI의 부가 기능들입니다.
 
 ---
 
-### 🏆 [RetroAchievements](retroachievements)
-
-> RetroArch에 내장된 RetroAchievements(업적) 기능. retroachievements.org 계정 필요.
-
----
-
-### 🎮 [RetroArch](retroarch)
-
-> RetroArch 메뉴 진입, 설정 경로, 오버라이드 등 고급 설정 안내.
-
----
-
 ### 🌍 [AI 게임 내 번역](ai-translation) 🚧
 
 > AI를 이용해 게임 텍스트를 실시간으로 번역하는 기능.
-
----
-
-### 🌙 [화면 보호기](screensavers)
-
-> 일정 시간 조작이 없으면 실행되는 화면 보호기 설정.
-
----
-
-### 🔎 [검색 기능](search) 🚧
-
-> 게임 목록에서 이름으로 검색하는 기능.
-
----
-
-### 📹 [비디오 스냅](video-snap)
-
-> 게임 목록에서 미리보기 영상을 보여주는 기능.
-
----
-
-### 🧪 [가상 시스템](virtual-systems) 🚧
-
-> 실제 하드웨어가 없는 가상의 시스템 카테고리를 구성하는 기능.
 
 ---
 
