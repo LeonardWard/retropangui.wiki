@@ -55,3 +55,7 @@ FileZilla, WinSCP, Cyberduck 등 SFTP 클라이언트를 사용합니다.
 ```bash
 passwd
 ```
+
+> **주의**: 이 명령은 SSH/SFTP 로그인 비밀번호만 바꿉니다. Samba(파일 공유) 계정은
+> 완전히 별도의 인증 저장소를 쓰기 때문에 `passwd`로는 안 바뀝니다 -
+> [Share](share) 문서의 "비밀번호 변경" 절을 따로 확인하세요.

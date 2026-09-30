@@ -65,7 +65,9 @@ PC에 SD카드를 연결하면 `share` 드라이브로 인식됩니다 (exFAT).
 | 사용자 | `pangui` |
 | 비밀번호 | `pangui` |
 
-> Samba(SMB) 계정은 SSH/SFTP와 동일한 `pangui`/`pangui`를 씁니다.
+> Samba(SMB) 계정은 SSH/SFTP와 동일한 `pangui`/`pangui`를 씁니다. 기본
+> 비밀번호는 보안을 위해 바꾸는 걸 권장하며, [Share](share) 문서에 방법이
+> 있습니다 - SSH `passwd`로는 안 바뀌니 주의하세요.
 
 ---
 
